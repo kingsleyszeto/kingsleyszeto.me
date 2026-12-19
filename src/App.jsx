@@ -2,7 +2,6 @@ import './App.scss';
 
 import { Container, Row, Col } from 'react-bootstrap';
 import React, { useRef, useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
 import Content from './components/Content';
 import RightRail from './components/RightRail';
 import ThemeToggle from './components/ThemeToggle';
@@ -32,10 +31,6 @@ function App() {
             <button type="button" className={city === 'ny' ? 'active' : ''} onClick={() => handleCitySwitch('ny')}>NY</button>
             <button type="button" className={city === 'sf' ? 'active' : ''} onClick={() => handleCitySwitch('sf')}>SF</button>
           </div>
-          <Link to="/typing" className="typing-game-link">
-            <span>Play the subway </span>
-            typing game
-          </Link>
           <ThemeToggle />
         </nav>
         <Row id="site" className={`city-${city}`} key={`scene-${city}-${sceneVersion}`}>
