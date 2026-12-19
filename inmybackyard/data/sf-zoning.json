@@ -1,0 +1,702 @@
+{
+ "id": "sf",
+ "width": 924,
+ "height": 906,
+ "tileMeters": 16,
+ "bbox": [
+  37.703,
+  -122.522,
+  37.834,
+  -122.354
+ ],
+ "layers": [
+  "district",
+  "height",
+  "heightMax",
+  "bulk",
+  "code"
+ ],
+ "districts": [
+  "—",
+  "RS",
+  "R2",
+  "RM",
+  "RMR",
+  "RHR",
+  "MXN",
+  "MXC",
+  "MXD",
+  "OFC",
+  "PDR",
+  "IND",
+  "PORT",
+  "INST",
+  "OS"
+ ],
+ "heightFt": [
+  0,
+  0,
+  0,
+  30,
+  35,
+  40,
+  45,
+  55,
+  65,
+  75,
+  85,
+  105,
+  130,
+  160,
+  200,
+  240,
+  300,
+  400,
+  550,
+  700,
+  1000,
+  1400
+ ],
+ "bulk": [
+  "",
+  "X",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K",
+  "L",
+  "M",
+  "N",
+  "R",
+  "R-2",
+  "R-3",
+  "R-4",
+  "S",
+  "S-2",
+  "T",
+  "V",
+  "W",
+  "CS",
+  "TB",
+  "TI",
+  "PM",
+  "Mission Rock",
+  "YBI",
+  "other"
+ ],
+ "codes": [
+  "",
+  "NCT-3",
+  "RTO-C",
+  "BR-MU",
+  "C-2",
+  "P",
+  "C-3-O",
+  "WMUG",
+  "RH-1(D)",
+  "NCD",
+  "RM-1",
+  "C-3-G",
+  "CMUO",
+  "CVR",
+  "MUO",
+  "C-3-O(SD)",
+  "C-3-R",
+  "M-1",
+  "C-3-S",
+  "CCB",
+  "CRNC",
+  "HP-RA",
+  "Job Corps",
+  "M-2",
+  "MUG",
+  "NC-1",
+  "MB-O",
+  "MB-RA",
+  "MR-MU",
+  "MUR",
+  "NC-2",
+  "NC-3",
+  "NC-S",
+  "NCT",
+  "NCT-1",
+  "NCT-2",
+  "PDR-1-D",
+  "PDR-1-B",
+  "P70-MU",
+  "RC-4",
+  "PDR-1-G",
+  "RED",
+  "PDR-2",
+  "PM-CF",
+  "PM-MU1",
+  "PM-MU2",
+  "RED-MX",
+  "PM-OS",
+  "RC-3",
+  "PM-R",
+  "PM-S",
+  "PPS-MU",
+  "RCD",
+  "RH-1",
+  "RH-2",
+  "RM-2",
+  "RM-3",
+  "RH-3",
+  "TI-R",
+  "UMU",
+  "RH-1(S)",
+  "RH DTR",
+  "RM-4",
+  "RTO-1",
+  "RTO-M",
+  "SALI",
+  "S-MU",
+  "SPD",
+  "SB-DTR",
+  "TB DTR",
+  "TI-MU",
+  "TI-OS",
+  "TI-PCI",
+  "WMUO",
+  "YBI-MU",
+  "YBI-OS",
+  "YBI-R",
+  "YBI-PCI",
+  "OSM landuse (no city zoning data)"
+ ],
+ "sources": {
+  "sfZoning": "https://data.sfgov.org/resource/3i4a-hu95 (via data/raw/sf/zoning.geojson)",
+  "sfHeights": "https://data.sfgov.org/resource/h9wh-cg3m.geojson",
+  "oakZoning": "https://services.arcgis.com/9tC74aDHuml0x5Yz/ArcGIS/rest/services/Zoning_Group_Layers_Eff20261020_Ord13901/FeatureServer/0",
+  "oakPort": "https://services.arcgis.com/9tC74aDHuml0x5Yz/ArcGIS/rest/services/Port_of_Oakland_Jurisdiction/FeatureServer/0",
+  "oakHeights": [
+   "Height___Commercial_Corridor_Eff20241217_Ord13823",
+   "HeightAreas_LakeMerritt",
+   "Height_DTbase_Eff20240829",
+   "HeightDowntownZIP_Eff20240829"
+  ]
+ },
+ "stats": {
+  "districts": {
+   "inferred": {
+    "RS": {
+     "tiles": 34414,
+     "km2": 8.81,
+     "pct": 73.51
+    },
+    "MXC": {
+     "tiles": 8492,
+     "km2": 2.17,
+     "pct": 18.14
+    },
+    "PDR": {
+     "tiles": 3859,
+     "km2": 0.99,
+     "pct": 8.24
+    },
+    "INST": {
+     "tiles": 49,
+     "km2": 0.01,
+     "pct": 0.1
+    }
+   },
+   "sf": {
+    "RS": {
+     "tiles": 86077,
+     "km2": 22.04,
+     "pct": 24.58
+    },
+    "OS": {
+     "tiles": 82761,
+     "km2": 21.19,
+     "pct": 23.63
+    },
+    "R2": {
+     "tiles": 34839,
+     "km2": 8.92,
+     "pct": 9.95
+    },
+    "RM": {
+     "tiles": 27731,
+     "km2": 7.1,
+     "pct": 7.92
+    },
+    "INST": {
+     "tiles": 27494,
+     "km2": 7.04,
+     "pct": 7.85
+    },
+    "MXN": {
+     "tiles": 22654,
+     "km2": 5.8,
+     "pct": 6.47
+    },
+    "RMR": {
+     "tiles": 21537,
+     "km2": 5.51,
+     "pct": 6.15
+    },
+    "MXC": {
+     "tiles": 16283,
+     "km2": 4.17,
+     "pct": 4.65
+    },
+    "PDR": {
+     "tiles": 15486,
+     "km2": 3.96,
+     "pct": 4.42
+    },
+    "PORT": {
+     "tiles": 6114,
+     "km2": 1.57,
+     "pct": 1.75
+    },
+    "MXD": {
+     "tiles": 5218,
+     "km2": 1.34,
+     "pct": 1.49
+    },
+    "OFC": {
+     "tiles": 2804,
+     "km2": 0.72,
+     "pct": 0.8
+    },
+    "RHR": {
+     "tiles": 1203,
+     "km2": 0.31,
+     "pct": 0.34
+    }
+   }
+  },
+  "heights": {
+   "inferred": {
+    "default": {
+     "tiles": 46814,
+     "km2": 11.98,
+     "pct": 100
+    }
+   },
+   "sf": {
+    "30": {
+     "tiles": 1679,
+     "km2": 0.43,
+     "pct": 0.48
+    },
+    "35": {
+     "tiles": 86172,
+     "km2": 22.06,
+     "pct": 24.61
+    },
+    "40": {
+     "tiles": 88322,
+     "km2": 22.61,
+     "pct": 25.22
+    },
+    "45": {
+     "tiles": 12143,
+     "km2": 3.11,
+     "pct": 3.47
+    },
+    "55": {
+     "tiles": 4524,
+     "km2": 1.16,
+     "pct": 1.29
+    },
+    "65": {
+     "tiles": 26454,
+     "km2": 6.77,
+     "pct": 7.55
+    },
+    "75": {
+     "tiles": 4999,
+     "km2": 1.28,
+     "pct": 1.43
+    },
+    "85": {
+     "tiles": 13973,
+     "km2": 3.58,
+     "pct": 3.99
+    },
+    "105": {
+     "tiles": 2963,
+     "km2": 0.76,
+     "pct": 0.85
+    },
+    "130": {
+     "tiles": 4001,
+     "km2": 1.02,
+     "pct": 1.14
+    },
+    "160": {
+     "tiles": 1287,
+     "km2": 0.33,
+     "pct": 0.37
+    },
+    "200": {
+     "tiles": 814,
+     "km2": 0.21,
+     "pct": 0.23
+    },
+    "240": {
+     "tiles": 1389,
+     "km2": 0.36,
+     "pct": 0.4
+    },
+    "300": {
+     "tiles": 1788,
+     "km2": 0.46,
+     "pct": 0.51
+    },
+    "400": {
+     "tiles": 959,
+     "km2": 0.25,
+     "pct": 0.27
+    },
+    "550": {
+     "tiles": 178,
+     "km2": 0.05,
+     "pct": 0.05
+    },
+    "700": {
+     "tiles": 66,
+     "km2": 0.02,
+     "pct": 0.02
+    },
+    "1000": {
+     "tiles": 20,
+     "km2": 0.01,
+     "pct": 0.01
+    },
+    "OS": {
+     "tiles": 83309,
+     "km2": 21.33,
+     "pct": 23.79
+    },
+    "special": {
+     "tiles": 15161,
+     "km2": 3.88,
+     "pct": 4.33
+    }
+   }
+  },
+  "codes": {
+   "OSM landuse (no city zoning data)": {
+    "INST": 49,
+    "MXC": 8492,
+    "PDR": 3859,
+    "RS": 34414
+   },
+   "TI-OS": {
+    "OS": 3909
+   },
+   "TI-PCI": {
+    "INST": 349
+   },
+   "TI-R": {
+    "RMR": 974
+   },
+   "Job Corps": {
+    "INST": 569
+   },
+   "TI-MU": {
+    "MXC": 589
+   },
+   "YBI-OS": {
+    "OS": 1091
+   },
+   "P": {
+    "INST": 26495,
+    "OS": 77430
+   },
+   "YBI-MU": {
+    "MXN": 100
+   },
+   "YBI-PCI": {
+    "INST": 40
+   },
+   "YBI-R": {
+    "RM": 184
+   },
+   "C-2": {
+    "MXC": 3658
+   },
+   "M-1": {
+    "PDR": 1478
+   },
+   "RTO-C": {
+    "MXN": 11308
+   },
+   "RH-1": {
+    "RS": 60564
+   },
+   "NC-1": {
+    "MXN": 1342
+   },
+   "RH-2": {
+    "R2": 34839
+   },
+   "RM-3": {
+    "RMR": 2569
+   },
+   "RH-3": {
+    "RM": 9665
+   },
+   "NCD": {
+    "MXN": 7092
+   },
+   "NC-S": {
+    "MXN": 1058
+   },
+   "RM-1": {
+    "RM": 11288
+   },
+   "NC-2": {
+    "MXN": 922
+   },
+   "RC-4": {
+    "RMR": 2609
+   },
+   "RM-2": {
+    "RM": 3286
+   },
+   "RH-1(D)": {
+    "RS": 25445
+   },
+   "RM-4": {
+    "RMR": 1732
+   },
+   "RC-3": {
+    "RMR": 454
+   },
+   "NC-3": {
+    "MXC": 1074
+   },
+   "CCB": {
+    "MXC": 187
+   },
+   "CRNC": {
+    "MXN": 273
+   },
+   "CVR": {
+    "MXC": 88
+   },
+   "C-3-O": {
+    "OFC": 1266
+   },
+   "C-3-O(SD)": {
+    "OFC": 1221
+   },
+   "C-3-G": {
+    "MXD": 1647
+   },
+   "C-3-S": {
+    "MXD": 718
+   },
+   "C-3-R": {
+    "MXD": 842
+   },
+   "TB DTR": {
+    "RHR": 174
+   },
+   "RH DTR": {
+    "RHR": 469
+   },
+   "M-2": {
+    "PORT": 6114
+   },
+   "NCT": {
+    "MXC": 3500
+   },
+   "SB-DTR": {
+    "RHR": 560
+   },
+   "MUO": {
+    "MXD": 432
+   },
+   "CMUO": {
+    "MXD": 1207
+   },
+   "MUR": {
+    "RMR": 684
+   },
+   "RH-1(S)": {
+    "RS": 68
+   },
+   "SPD": {
+    "MXC": 50
+   },
+   "NCT-3": {
+    "MXC": 822
+   },
+   "MUG": {
+    "MXC": 873
+   },
+   "RTO-1": {
+    "RM": 1695
+   },
+   "SALI": {
+    "PDR": 614
+   },
+   "RED": {
+    "RM": 323
+   },
+   "WMUG": {
+    "MXC": 610
+   },
+   "MB-RA": {
+    "RMR": 3937
+   },
+   "RED-MX": {
+    "MXN": 228
+   },
+   "MB-O": {
+    "OFC": 190
+   },
+   "MR-MU": {
+    "MXD": 372
+   },
+   "RCD": {
+    "MXC": 239
+   },
+   "UMU": {
+    "MXC": 2869
+   },
+   "WMUO": {
+    "OFC": 127
+   },
+   "PDR-1-G": {
+    "PDR": 3124
+   },
+   "PDR-1-D": {
+    "PDR": 610
+   },
+   "RTO-M": {
+    "RM": 1290
+   },
+   "P70-MU": {
+    "MXC": 552
+   },
+   "NCT-2": {
+    "MXN": 140
+   },
+   "PPS-MU": {
+    "MXC": 404
+   },
+   "PDR-2": {
+    "PDR": 9309
+   },
+   "PDR-1-B": {
+    "PDR": 351
+   },
+   "HP-RA": {
+    "RMR": 7279
+   },
+   "S-MU": {
+    "MXC": 520
+   },
+   "BR-MU": {
+    "MXC": 248
+   },
+   "NCT-1": {
+    "MXN": 31
+   },
+   "PM-R": {
+    "RMR": 1299
+   },
+   "PM-OS": {
+    "OS": 331
+   },
+   "PM-MU2": {
+    "MXN": 51
+   },
+   "PM-MU1": {
+    "MXN": 109
+   },
+   "PM-S": {
+    "INST": 16
+   },
+   "PM-CF": {
+    "INST": 25
+   }
+  },
+  "oakHeightMapTiles": {
+   "corridor": 0,
+   "lakemerritt": 0,
+   "dtbase": 0,
+   "dtzip": 0
+  },
+  "nonconforming": {
+   "sf": {
+    "buildings": 159370,
+    "overBase": 5693,
+    "overBase10": 933,
+    "overMax": 819,
+    "special": 580,
+    "inOS": 1439,
+    "byDistrict": {
+     "RS": [
+      73418,
+      151
+     ],
+     "R2": [
+      33167,
+      28
+     ],
+     "RM": [
+      20463,
+      180
+     ],
+     "MXN": [
+      16026,
+      53
+     ],
+     "RMR": [
+      4538,
+      163
+     ],
+     "MXC": [
+      4466,
+      55
+     ],
+     "INST": [
+      1886,
+      44
+     ],
+     "MXD": [
+      1011,
+      130
+     ],
+     "PDR": [
+      2050,
+      12
+     ],
+     "PORT": [
+      273,
+      13
+     ],
+     "OFC": [
+      512,
+      86
+     ],
+     "RHR": [
+      121,
+      18
+     ]
+    }
+   }
+  },
+  "tileFloorsCheck": {
+   "tiles": 146355,
+   "over": 5878
+  },
+  "unmapped": {}
+ }
+}

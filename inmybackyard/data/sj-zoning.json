@@ -1,0 +1,170 @@
+{
+ "id": "sj",
+ "width": 1273,
+ "height": 1175,
+ "tileMeters": 16,
+ "bbox": [
+  37.26,
+  -122.01,
+  37.43,
+  -121.78
+ ],
+ "layers": [
+  "district",
+  "height",
+  "heightMax",
+  "bulk",
+  "code"
+ ],
+ "districts": [
+  "—",
+  "RS",
+  "R2",
+  "RM",
+  "RMR",
+  "RHR",
+  "MXN",
+  "MXC",
+  "MXD",
+  "OFC",
+  "PDR",
+  "IND",
+  "PORT",
+  "INST",
+  "OS"
+ ],
+ "heightFt": [
+  0,
+  0,
+  0,
+  30,
+  35,
+  40,
+  45,
+  55,
+  65,
+  75,
+  85,
+  105,
+  130,
+  160,
+  200,
+  240,
+  300,
+  400,
+  550,
+  700,
+  1000,
+  1400
+ ],
+ "bulk": [
+  "",
+  "X",
+  "A",
+  "B",
+  "C",
+  "D",
+  "E",
+  "F",
+  "G",
+  "H",
+  "I",
+  "J",
+  "K",
+  "L",
+  "M",
+  "N",
+  "R",
+  "R-2",
+  "R-3",
+  "R-4",
+  "S",
+  "S-2",
+  "T",
+  "V",
+  "W",
+  "CS",
+  "TB",
+  "TI",
+  "PM",
+  "Mission Rock",
+  "YBI",
+  "other"
+ ],
+ "codes": [
+  "",
+  "OSM landuse (no city zoning data)"
+ ],
+ "sources": {
+  "sfZoning": "https://data.sfgov.org/resource/3i4a-hu95 (via data/raw/sf/zoning.geojson)",
+  "sfHeights": "https://data.sfgov.org/resource/h9wh-cg3m.geojson",
+  "oakZoning": "https://services.arcgis.com/9tC74aDHuml0x5Yz/ArcGIS/rest/services/Zoning_Group_Layers_Eff20261020_Ord13901/FeatureServer/0",
+  "oakPort": "https://services.arcgis.com/9tC74aDHuml0x5Yz/ArcGIS/rest/services/Port_of_Oakland_Jurisdiction/FeatureServer/0",
+  "oakHeights": [
+   "Height___Commercial_Corridor_Eff20241217_Ord13823",
+   "HeightAreas_LakeMerritt",
+   "Height_DTbase_Eff20240829",
+   "HeightDowntownZIP_Eff20240829"
+  ],
+  "nycZoning": [
+   "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/nyzd/FeatureServer/0",
+   "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/nyco/FeatureServer/0",
+   "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/nysp/FeatureServer/0"
+  ]
+ },
+ "stats": {
+  "districts": {
+   "inferred": {
+    "RS": {
+     "tiles": 713562,
+     "km2": 182.67,
+     "pct": 73.3
+    },
+    "MXC": {
+     "tiles": 183218,
+     "km2": 46.9,
+     "pct": 18.82
+    },
+    "PDR": {
+     "tiles": 76507,
+     "km2": 19.59,
+     "pct": 7.86
+    },
+    "INST": {
+     "tiles": 163,
+     "km2": 0.04,
+     "pct": 0.02
+    }
+   }
+  },
+  "heights": {
+   "inferred": {
+    "default": {
+     "tiles": 973450,
+     "km2": 249.2,
+     "pct": 100
+    }
+   }
+  },
+  "codes": {
+   "OSM landuse (no city zoning data)": {
+    "PDR": 76507,
+    "RS": 713562,
+    "MXC": 183218,
+    "INST": 163
+   }
+  },
+  "oakHeightMapTiles": {
+   "corridor": 0,
+   "lakemerritt": 0,
+   "dtbase": 0,
+   "dtzip": 0
+  },
+  "nonconforming": {},
+  "tileFloorsCheck": {
+   "tiles": 0,
+   "over": 0
+  },
+  "unmapped": {}
+ }
+}

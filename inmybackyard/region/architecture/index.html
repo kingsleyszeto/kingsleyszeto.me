@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BaySim · rezone the Bay</title>
+    <script type="module" crossorigin src="/inmybackyard/assets/index-CZvKZAqd.js"></script>
+    <link rel="stylesheet" crossorigin href="/inmybackyard/assets/index-DcruFk5u.css">
+  </head>
+  <body>
+    <canvas id="map"></canvas>
+
+    <div id="loading">
+      <div class="logo">BaySim</div>
+      <div id="loading-city"></div>
+      <progress id="loading-progress" aria-label="Map loading progress" max="100" value="0"></progress>
+      <div class="loading-stage">
+        <span id="loading-msg" role="status">Opening map…</span>
+        <span id="loading-percent" aria-hidden="true">0%</span>
+      </div>
+      <button id="loading-retry" hidden>Try again</button>
+    </div>
+
+    <header id="top">
+      <div class="brand">
+        <span class="logo">BaySim</span>
+        <span id="region-name">San Francisco</span>
+      </div>
+      <div class="clock">
+        <span id="date">Jan 1, 2026</span>
+        <div class="speeds" role="group" aria-label="Game speed">
+          <button data-speed="0" title="Pause (Space)">❚❚</button>
+          <button data-speed="1" title="Turtle">▶</button>
+          <button data-speed="2" title="Llama">▶▶</button>
+          <button data-speed="3" title="Cheetah">▶▶▶</button>
+        </div>
+      </div>
+      <div class="rotate" role="group" aria-label="Rotate view">
+        <button id="rot-l" title="Rotate left ( [ )" aria-label="Rotate left">↺</button>
+        <button id="facing" title="Right-drag to rotate and tilt. Page Up / Down adjusts tilt. Click or press Home to reset tilt.">NE 30°</button>
+        <button id="rot-r" title="Rotate right ( ] )" aria-label="Rotate right">↻</button>
+      </div>
+      <label class="jump">
+        <select id="jump" aria-label="Jump to neighborhood"></select>
+      </label>
+    </header>
+
+    <aside id="stats">
+      <div class="stat"><span>Population</span><b id="pop">—</b></div>
+      <div class="stat"><span>Jobs</span><b id="jobs">—</b></div>
+      <div class="stat"><span>Rent index</span><b id="rent">—</b></div>
+      <div class="stat"><span>Building</span><b id="building">—</b></div>
+      <div class="stat"><span>City funds</span><b id="funds">—</b></div>
+      <div class="rci" title="Demand by use: housing / retail / office / PDR (production, distribution &amp; repair)">
+        <div class="bar r" title="Housing"><i id="d-res"></i><label>H</label></div>
+        <div class="bar c" title="Retail"><i id="d-retail"></i><label>R</label></div>
+        <div class="bar o" title="Office"><i id="d-office"></i><label>O</label></div>
+        <div class="bar i" title="PDR"><i id="d-pdr"></i><label>P</label></div>
+      </div>
+      <div class="views" role="group" aria-label="View">
+        <button data-view="city" class="on">City</button>
+        <button data-view="zones">Zones</button>
+        <button data-view="real" title="The original city zoning, as standard districts">Real zoning</button>
+        <button data-view="height" title="Height limits">Height</button>
+      </div>
+      <div id="legend"></div>
+      <button id="reset-map" class="debug" title="Debug: discard this save and reload the real city">↺ Reset map</button>
+    </aside>
+
+    <div id="info" hidden></div>
+    <div id="toast" hidden></div>
+    <div id="cost" hidden></div>
+
+    <nav id="tools" aria-label="Tools"></nav>
+
+    <footer id="credits">
+      <button class="ci" type="button" aria-label="Map data credits" aria-expanded="false">© Credits</button>
+      <span class="ct">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a>
+      contributors · Zoning: <a href="https://data.sfgov.org/d/3i4a-hu95" target="_blank" rel="noreferrer">SF Planning / DataSF</a>,
+      <a href="https://services.arcgis.com/9tC74aDHuml0x5Yz/ArcGIS/rest/services/Zoning_Group_Layers_Eff20261020_Ord13901/FeatureServer/0" target="_blank" rel="noreferrer">Oakland</a>
+      · <a href="https://github.com/microsoft/GlobalMLBuildingFootprints" target="_blank" rel="noreferrer">Microsoft footprints</a>
+      · Art direction after <a href="https://isometricsf.com" target="_blank" rel="noreferrer">isometric sf</a></span>
+    </footer>
+
+  </body>
+</html>

@@ -1,0 +1,45 @@
+{
+  "id": "seattle",
+  "name": "Seattle & Bellevue",
+  "width": 1455,
+  "height": 1175,
+  "tileMeters": 16,
+  "bbox": [
+    47.525,
+    -122.425,
+    47.695,
+    -122.115
+  ],
+  "population": 780000,
+  "jobs": 685000,
+  "layers": [
+    "terrain",
+    "road",
+    "land",
+    "zone",
+    "bkind",
+    "floors",
+    "realcode",
+    "bvar",
+    "mass"
+  ],
+  "codes": [
+    ""
+  ],
+  "ground": {
+    "cell": 2,
+    "width": 11640,
+    "height": 9400,
+    "format": "u8gz"
+  },
+  "files": {
+    "buildings": "seattle-buildings.bin",
+    "ground": "seattle-ground.u8z",
+    "dem": "seattle-dem.bin",
+    "trees": "seattle-trees.bin",
+    "owner": "seattle-owner.bin",
+    "roads": "seattle-roads.bin",
+    "structures": "seattle-structures.bin",
+    "railnet": "seattle-railnet.bin"
+  }
+}

@@ -1,0 +1,908 @@
+{
+ "region": "sf",
+ "built": "2026-12-17T06:07:52.283Z",
+ "source": "OpenStreetMap via Overpass (data/raw/sf-roadnet)",
+ "frame": "x east, y south, metres from the region bbox NW corner (as build-city.mjs); z metres above sea level",
+ "counts": {
+  "vertices": 117737,
+  "syntheticVertices": 4296,
+  "nodes": 27344,
+  "edges": 37387,
+  "polylinePoints": 165167,
+  "turnRestrictions": 1552,
+  "names": 2350
+ },
+ "bytes": {
+  "raw": 3743188,
+  "gzip": 2265367
+ },
+ "droppedWays": {
+  "highway=service": 1435,
+  "highway=residential": 166,
+  "highway=track": 74,
+  "highway=pedestrian": 394,
+  "highway=construction": 52,
+  "highway=unclassified": 41,
+  "highway=tertiary": 11,
+  "highway=secondary_link": 2,
+  "highway=proposed": 2,
+  "highway=living_street": 3,
+  "railway=miniature": 2,
+  "railway=platform": 247,
+  "railway=miniature/yard": 1,
+  "railway=light_rail/crossover": 43,
+  "railway=light_rail/spur": 23,
+  "highway=platform": 121,
+  "railway=rail/spur": 8,
+  "railway=subway/crossover": 9,
+  "railway=subway/spur": 1,
+  "railway=rail/siding": 3,
+  "railway=abandoned": 19,
+  "railway=rail/crossover": 11,
+  "railway=light_rail/yard": 161,
+  "railway=light_rail/siding": 9,
+  "railway=ventilation_shaft": 1,
+  "railway=disused": 20,
+  "railway=tram/crossover": 11,
+  "railway=abandoned/yard": 4,
+  "railway=disused/spur": 10,
+  "railway=abandoned/spur": 11,
+  "railway=rail/yard": 56,
+  "railway=razed/siding": 1,
+  "railway=disused/crossover": 6,
+  "railway=disused/yard": 1,
+  "railway=tram/siding": 14,
+  "railway=turntable": 3,
+  "railway=proposed": 2,
+  "railway=tram/spur": 5
+ },
+ "km": {
+  "total": 2554.1,
+  "car": 2324.5,
+  "busOnly": 22.7,
+  "track": 206.9,
+  "bridgeTagged": 72.7,
+  "tunnelTagged": 71.2,
+  "coveredTagged": 4.5,
+  "roadBridge": 67.2,
+  "roadTunnel": 5.3,
+  "trackTunnel": 65.9,
+  "deckMoreThan3mAboveGround": 94.9,
+  "deckMoreThan10mAboveGround": 58.1,
+  "belowGroundMoreThan3m": 92.3,
+  "approachEmbankments": 111.4,
+  "oneway": 736.6,
+  "byClass": {
+   "unclassified": {
+    "edges": 729,
+    "km": 60.6
+   },
+   "service": {
+    "edges": 9531,
+    "km": 368.3
+   },
+   "residential": {
+    "edges": 13061,
+    "km": 1136.2
+   },
+   "primary": {
+    "edges": 2596,
+    "km": 150.2
+   },
+   "tertiary": {
+    "edges": 4052,
+    "km": 232.1
+   },
+   "secondary": {
+    "edges": 4210,
+    "km": 219.3
+   },
+   "motorway": {
+    "edges": 727,
+    "km": 130.6
+   },
+   "trunk": {
+    "edges": 449,
+    "km": 32.8
+   },
+   "busway": {
+    "edges": 234,
+    "km": 14.8
+   },
+   "living_street": {
+    "edges": 24,
+    "km": 2.4
+   },
+   "light_rail": {
+    "edges": 1071,
+    "km": 103.1
+   },
+   "subway": {
+    "edges": 47,
+    "km": 42.2
+   },
+   "cable_car": {
+    "edges": 217,
+    "km": 13.6
+   },
+   "rail": {
+    "edges": 105,
+    "km": 28.6
+   },
+   "tram": {
+    "edges": 334,
+    "km": 19.4
+   }
+  }
+ },
+ "connectivity": {
+  "car": {
+   "arcs": 59064,
+   "components": 395,
+   "largestNodes": 25797,
+   "nodes": 26625,
+   "largestNodeShare": 0.9689,
+   "edgesInLargest": 34384,
+   "edges": 35197,
+   "kmInLargest": 2252.8,
+   "km": 2324.5
+  },
+  "bus": {
+   "arcs": 59602,
+   "components": 393,
+   "largestNodes": 26020,
+   "nodes": 26842,
+   "largestNodeShare": 0.9694,
+   "edgesInLargest": 34803,
+   "edges": 35612,
+   "kmInLargest": 2275.3,
+   "km": 2347
+  },
+  "largestCarIslandsOutsideMain": [
+   {
+    "metres": 3517,
+    "crossesRegionEdge": true,
+    "example": "service",
+    "way": 12171828,
+    "lat": 37.83174,
+    "lon": -122.51474
+   },
+   {
+    "metres": 3176,
+    "crossesRegionEdge": true,
+    "example": "Dwight D. Eisenhower Highway",
+    "way": 237731428,
+    "lat": 37.81329,
+    "lon": -122.36143
+   },
+   {
+    "metres": 3058,
+    "crossesRegionEdge": true,
+    "example": "Dwight D. Eisenhower Highway",
+    "way": 236348361,
+    "lat": 37.82219,
+    "lon": -122.32776
+   },
+   {
+    "metres": 2578,
+    "crossesRegionEdge": true,
+    "example": "Conzelman Road",
+    "way": 12171160,
+    "lat": 37.82699,
+    "lon": -122.49927
+   },
+   {
+    "metres": 2337,
+    "crossesRegionEdge": true,
+    "example": "Simmonds Road",
+    "way": 12182183,
+    "lat": 37.82999,
+    "lon": -122.52725
+   },
+   {
+    "metres": 1953,
+    "crossesRegionEdge": false,
+    "example": "Golden Gate Bridge",
+    "way": 537838948,
+    "lat": 37.82548,
+    "lon": -122.47928
+   },
+   {
+    "metres": 1949,
+    "crossesRegionEdge": false,
+    "example": "Golden Gate Bridge",
+    "way": 595194543,
+    "lat": 37.80812,
+    "lon": -122.47647
+   },
+   {
+    "metres": 1834,
+    "crossesRegionEdge": false,
+    "example": "service",
+    "way": 996990389,
+    "lat": 37.79427,
+    "lon": -122.46859
+   },
+   {
+    "metres": 1759,
+    "crossesRegionEdge": true,
+    "example": "Conzelman Road",
+    "way": 12171160,
+    "lat": 37.82745,
+    "lon": -122.51079
+   },
+   {
+    "metres": 1416,
+    "crossesRegionEdge": true,
+    "example": "service",
+    "way": 12187982,
+    "lat": 37.83371,
+    "lon": -122.47788
+   },
+   {
+    "metres": 1365,
+    "crossesRegionEdge": true,
+    "example": "service",
+    "way": 563425553,
+    "lat": 37.7052,
+    "lon": -122.41276
+   },
+   {
+    "metres": 1240,
+    "crossesRegionEdge": true,
+    "example": "Northgate Avenue",
+    "way": 8931432,
+    "lat": 37.70323,
+    "lon": -122.48648
+   }
+  ],
+  "carKmOutsideMainTouchingRegionEdge": 34.5,
+  "carKmOutsideMainInterior": 34.3
+ },
+ "layeredCrossings": {
+  "total": 2568,
+  "ok": 2392,
+  "violations": [
+   {
+    "lat": 37.70502,
+    "lon": -122.47209,
+    "clearance": 4
+   },
+   {
+    "lat": 37.80631,
+    "lon": -122.47442,
+    "clearance": 4.5
+   },
+   {
+    "lat": 37.807,
+    "lon": -122.47574,
+    "clearance": 3.2
+   },
+   {
+    "lat": 37.80703,
+    "lon": -122.4757,
+    "clearance": 3.7
+   },
+   {
+    "lat": 37.80706,
+    "lon": -122.47566,
+    "clearance": 4.4
+   },
+   {
+    "lat": 37.80708,
+    "lon": -122.47563,
+    "clearance": 4.8
+   },
+   {
+    "lat": 37.70514,
+    "lon": -122.47103,
+    "clearance": 3.6
+   },
+   {
+    "lat": 37.70536,
+    "lon": -122.47095,
+    "clearance": 2
+   },
+   {
+    "lat": 37.70483,
+    "lon": -122.47214,
+    "clearance": 4.4
+   },
+   {
+    "lat": 37.70831,
+    "lon": -122.46915,
+    "clearance": 4.8
+   },
+   {
+    "lat": 37.7125,
+    "lon": -122.45399,
+    "clearance": 4.1
+   },
+   {
+    "lat": 37.7083,
+    "lon": -122.39685,
+    "clearance": 2.8
+   },
+   {
+    "lat": 37.71844,
+    "lon": -122.44858,
+    "clearance": 2
+   },
+   {
+    "lat": 37.71846,
+    "lon": -122.44858,
+    "clearance": 3.6
+   },
+   {
+    "lat": 37.7186,
+    "lon": -122.44833,
+    "clearance": 1.6
+   }
+  ],
+  "violationCount": 176,
+  "stackedVertices": 993
+ },
+ "structureGrades": {
+  "over8pct": 194,
+  "over12pct": 50,
+  "worst": [
+   {
+    "way": 1540686845,
+    "name": "",
+    "grade": 0.74,
+    "lat": 37.78188,
+    "lon": -122.50325
+   },
+   {
+    "way": 27147055,
+    "name": "Paulding Street",
+    "grade": 0.22,
+    "lat": 37.7283,
+    "lon": -122.44379
+   },
+   {
+    "way": 31487932,
+    "name": "",
+    "grade": 0.15,
+    "lat": 37.73122,
+    "lon": -122.43497
+   },
+   {
+    "way": 309010731,
+    "name": "",
+    "grade": 0.15,
+    "lat": 37.73132,
+    "lon": -122.43481
+   },
+   {
+    "way": 97635887,
+    "name": "23rd Street",
+    "grade": 0.13,
+    "lat": 37.75512,
+    "lon": -122.39267
+   },
+   {
+    "way": 27239369,
+    "name": "20th Street",
+    "grade": 0.13,
+    "lat": 37.76024,
+    "lon": -122.39286
+   },
+   {
+    "way": 59766570,
+    "name": "Veterans Boulevard",
+    "grade": 0.68,
+    "lat": 37.79083,
+    "lon": -122.47011
+   },
+   {
+    "way": 648873170,
+    "name": "",
+    "grade": 0.24,
+    "lat": 37.80313,
+    "lon": -122.47066
+   },
+   {
+    "way": 167952611,
+    "name": "Presidio Parkway",
+    "grade": 0.26,
+    "lat": 37.8033,
+    "lon": -122.45444
+   },
+   {
+    "way": 364469663,
+    "name": "Presidio Parkway",
+    "grade": 0.36,
+    "lat": 37.80309,
+    "lon": -122.45413
+   }
+  ]
+ },
+ "transit": {
+  "muni bus+trolleybus": {
+   "routeVariants": 135,
+   "refs": 56,
+   "wayMembers": 17046,
+   "wayMembersInBox": 17046,
+   "wayMembersInGraph": 16983,
+   "stopRoleNodes": 5424,
+   "stopNodesOnGraph": 5405
+  },
+  "other bus": {
+   "routeVariants": 117,
+   "refs": 56,
+   "wayMembers": 45447,
+   "wayMembersInBox": 7752,
+   "wayMembersInGraph": 7701,
+   "stopRoleNodes": 2829,
+   "stopNodesOnGraph": 594
+  },
+  "muni metro+streetcar+cable car": {
+   "routeVariants": 22,
+   "refs": 11,
+   "wayMembers": 366,
+   "wayMembersInBox": 366,
+   "wayMembersInGraph": 358,
+   "stopRoleNodes": 611,
+   "stopNodesOnGraph": 611
+  },
+  "bart": {
+   "routeVariants": 10,
+   "refs": 4,
+   "wayMembers": 1423,
+   "wayMembersInBox": 200,
+   "wayMembersInGraph": 200,
+   "stopRoleNodes": 234,
+   "stopNodesOnGraph": 90
+  },
+  "caltrain": {
+   "routeVariants": 22,
+   "refs": 5,
+   "wayMembers": 3838,
+   "wayMembersInBox": 685,
+   "wayMembersInGraph": 685,
+   "stopRoleNodes": 482,
+   "stopNodesOnGraph": 62
+  },
+  "stopsInFile": 7574
+ },
+ "probes": [
+  {
+   "label": "Broadway Tunnel",
+   "ways": [
+    8921175
+   ],
+   "points": 30,
+   "zMin": 34,
+   "zMax": 51.9,
+   "relMin": -50.4,
+   "relMax": -5.4,
+   "ends": [
+    {
+     "lon": -122.41129,
+     "lat": 37.79727,
+     "z": 35.4,
+     "ground": 40.8
+    },
+    {
+     "lon": -122.41785,
+     "lat": 37.79641,
+     "z": 51.9,
+     "ground": 59.8
+    }
+   ],
+   "mid": {
+    "lon": -122.41468,
+    "lat": 37.79682,
+    "z": 43,
+    "ground": 93.4
+   }
+  },
+  {
+   "label": "Stockton Tunnel",
+   "ways": [
+    417099350
+   ],
+   "points": 14,
+   "zMin": 29.3,
+   "zMax": 40.7,
+   "relMin": -19.5,
+   "relMax": -1.9,
+   "ends": [
+    {
+     "lon": -122.40715,
+     "lat": 37.79028,
+     "z": 29.3,
+     "ground": 33.1
+    },
+    {
+     "lon": -122.40765,
+     "lat": 37.79275,
+     "z": 40.7,
+     "ground": 42.6
+    }
+   ],
+   "mid": {
+    "lon": -122.40741,
+    "lat": 37.79156,
+    "z": 34.8,
+    "ground": 54.1
+   }
+  },
+  {
+   "label": "MacArthur Tunnel (Presidio)",
+   "ways": [
+    23874453,
+    59766608
+   ],
+   "points": 40,
+   "zMin": 57.7,
+   "zMax": 67,
+   "relMin": -28.7,
+   "relMax": -5.9,
+   "ends": [
+    {
+     "lon": -122.46957,
+     "lat": 37.79259,
+     "z": 65.8,
+     "ground": 71.7
+    },
+    {
+     "lon": -122.46966,
+     "lat": 37.79259,
+     "z": 57.7,
+     "ground": 72.1
+    }
+   ],
+   "mid": {
+    "lon": -122.46959,
+    "lat": 37.79616,
+    "z": 65.5,
+    "ground": 79.1
+   }
+  },
+  {
+   "label": "Presidio Parkway tunnels",
+   "ways": [
+    167952618,
+    251506305,
+    167952609,
+    167952611,
+    167952621
+   ],
+   "points": 52,
+   "zMin": -2.8,
+   "zMax": 24.4,
+   "relMin": -10,
+   "relMax": 0.5,
+   "ends": [
+    {
+     "lon": -122.46155,
+     "lat": 37.80173,
+     "z": 20.8,
+     "ground": 23.2
+    },
+    {
+     "lon": -122.45425,
+     "lat": 37.80307,
+     "z": 0.7,
+     "ground": 5.2
+    }
+   ],
+   "mid": {
+    "lon": -122.45742,
+    "lat": 37.80261,
+    "z": 5.1,
+    "ground": 4.6
+   }
+  },
+  {
+   "label": "YBI tunnel (I-80)",
+   "ways": [
+    11415208,
+    50691047
+   ],
+   "points": 19,
+   "zMin": 41.8,
+   "zMax": 68.4,
+   "relMin": -45,
+   "relMax": 5.5,
+   "ends": [
+    {
+     "lon": -122.36507,
+     "lat": 37.81016,
+     "z": 68.4,
+     "ground": 62.9
+    },
+    {
+     "lon": -122.36504,
+     "lat": 37.81014,
+     "z": 50.6,
+     "ground": 62.7
+    }
+   ],
+   "mid": {
+    "lon": -122.36633,
+    "lat": 37.80893,
+    "z": 41.8,
+    "ground": 53
+   }
+  },
+  {
+   "label": "Bay Bridge west span upper (8921938)",
+   "ways": [
+    8921938
+   ],
+   "points": 159,
+   "zMin": 58.4,
+   "zMax": 72,
+   "relMin": 28,
+   "relMax": 72,
+   "ends": [
+    {
+     "lon": -122.36729,
+     "lat": 37.80808,
+     "z": 58.5,
+     "ground": 30.5
+    },
+    {
+     "lon": -122.39073,
+     "lat": 37.7862,
+     "z": 58.4,
+     "ground": 20.8
+    }
+   ],
+   "mid": {
+    "lon": -122.37899,
+    "lat": 37.79715,
+    "z": 72,
+    "ground": 0
+   }
+  },
+  {
+   "label": "Bay Bridge west span lower (661905446)",
+   "ways": [
+    661905446
+   ],
+   "points": 157,
+   "zMin": 49.5,
+   "zMax": 63,
+   "relMin": 18.8,
+   "relMax": 63,
+   "ends": [
+    {
+     "lon": -122.39037,
+     "lat": 37.78648,
+     "z": 49.9,
+     "ground": 5.4
+    },
+    {
+     "lon": -122.36726,
+     "lat": 37.80806,
+     "z": 49.5,
+     "ground": 30.7
+    }
+   ],
+   "mid": {
+    "lon": -122.37882,
+    "lat": 37.79727,
+    "z": 63,
+    "ground": 0
+   }
+  },
+  {
+   "label": "Golden Gate Bridge deck",
+   "ways": [
+    1560010118,
+    1560010131,
+    537838948,
+    595194543,
+    1557712986,
+    1557712987,
+    1560010146,
+    1560010147,
+    1560010151,
+    1560010152,
+    1321812310
+   ],
+   "points": 283,
+   "zMin": 54.9,
+   "zMax": 74.7,
+   "relMin": 0,
+   "relMax": 70.5,
+   "ends": [
+    {
+     "lon": -122.47657,
+     "lat": 37.80805,
+     "z": 57,
+     "ground": 54.9
+    },
+    {
+     "lon": -122.48065,
+     "lat": 37.83212,
+     "z": 73.9,
+     "ground": 58.1
+    }
+   ],
+   "mid": {
+    "lon": -122.47783,
+    "lat": 37.81397,
+    "z": 70,
+    "ground": 0.3
+   }
+  },
+  {
+   "label": "Central Freeway viaduct (L1/L2)",
+   "ways": [
+    617730082,
+    628897455,
+    27167768,
+    33111467,
+    119237653,
+    8915288
+   ],
+   "points": 128,
+   "zMin": 18.5,
+   "zMax": 29.1,
+   "relMin": 11.7,
+   "relMax": 22,
+   "ends": [
+    {
+     "lon": -122.40919,
+     "lat": 37.76974,
+     "z": 21.9,
+     "ground": 5.4
+    },
+    {
+     "lon": -122.40689,
+     "lat": 37.76902,
+     "z": 20.2,
+     "ground": 4.9
+    }
+   ],
+   "mid": {
+    "lon": -122.41199,
+    "lat": 37.76944,
+    "z": 22.6,
+    "ground": 6.5
+   }
+  },
+  {
+   "label": "Central Freeway over Mission St (222603227/9)",
+   "ways": [
+    222603227,
+    222603229,
+    1520221792
+   ],
+   "points": 64,
+   "zMin": 18.5,
+   "zMax": 23.1,
+   "relMin": 8,
+   "relMax": 12.2,
+   "ends": [
+    {
+     "lon": -122.42225,
+     "lat": 37.77053,
+     "z": 23.1,
+     "ground": 14.7
+    },
+    {
+     "lon": -122.41977,
+     "lat": 37.7701,
+     "z": 21.1,
+     "ground": 9.5
+    }
+   ],
+   "mid": {
+    "lon": -122.42036,
+    "lat": 37.77012,
+    "z": 21.5,
+    "ground": 10
+   }
+  },
+  {
+   "label": "Alemany Maze L4 ramp",
+   "ways": [
+    8915137,
+    8918870,
+    61161392,
+    23925280,
+    395418630,
+    513702093,
+    513702092,
+    513702094,
+    48582250
+   ],
+   "points": 136,
+   "zMin": 19.8,
+   "zMax": 57.5,
+   "relMin": 9.4,
+   "relMax": 33.1,
+   "ends": [
+    {
+     "lon": -122.41131,
+     "lat": 37.73359,
+     "z": 19.9,
+     "ground": 10.5
+    },
+    {
+     "lon": -122.40477,
+     "lat": 37.73281,
+     "z": 52.8,
+     "ground": 21.9
+    }
+   ],
+   "mid": {
+    "lon": -122.4069,
+    "lat": 37.73515,
+    "z": 41.1,
+    "ground": 13
+   }
+  },
+  {
+   "label": "Twin Peaks Tunnel (Muni)",
+   "ways": [
+    160278866,
+    160278870,
+    551610107
+   ],
+   "points": 323,
+   "zMin": 44.8,
+   "zMax": 124.4,
+   "relMin": -140.6,
+   "relMax": -2.7,
+   "ends": [
+    {
+     "lon": -122.46528,
+     "lat": 37.74154,
+     "z": 108.1,
+     "ground": 117.4
+    },
+    {
+     "lon": -122.46528,
+     "lat": 37.74154,
+     "z": 108.1,
+     "ground": 117.4
+    }
+   ],
+   "mid": {
+    "lon": -122.4383,
+    "lat": 37.76174,
+    "z": 45.4,
+    "ground": 54.4
+   }
+  },
+  {
+   "label": "Sunset Tunnel (Muni N)",
+   "ways": [
+    160297020,
+    160297275
+   ],
+   "points": 135,
+   "zMin": 49,
+   "zMax": 90.8,
+   "relMin": -100.2,
+   "relMax": -3.7,
+   "ends": [
+    {
+     "lon": -122.4487,
+     "lat": 37.76642,
+     "z": 90.8,
+     "ground": 94.5
+    },
+    {
+     "lon": -122.44871,
+     "lat": 37.76645,
+     "z": 89.6,
+     "ground": 94.7
+    }
+   ],
+   "mid": {
+    "lon": -122.43451,
+    "lat": 37.76927,
+    "z": 49,
+    "ground": 56.3
+   }
+  }
+ ]
+}

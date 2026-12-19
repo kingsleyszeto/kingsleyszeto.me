@@ -1,0 +1,45 @@
+{
+  "id": "sj",
+  "name": "San José",
+  "width": 1273,
+  "height": 1175,
+  "tileMeters": 16,
+  "bbox": [
+    37.26,
+    -122.01,
+    37.43,
+    -121.78
+  ],
+  "population": 970000,
+  "jobs": 500000,
+  "layers": [
+    "terrain",
+    "road",
+    "land",
+    "zone",
+    "bkind",
+    "floors",
+    "realcode",
+    "bvar",
+    "mass"
+  ],
+  "codes": [
+    ""
+  ],
+  "ground": {
+    "cell": 2,
+    "width": 10184,
+    "height": 9400,
+    "format": "u8gz"
+  },
+  "files": {
+    "buildings": "sj-buildings.bin",
+    "ground": "sj-ground.u8z",
+    "dem": "sj-dem.bin",
+    "trees": "sj-trees.bin",
+    "owner": "sj-owner.bin",
+    "roads": "sj-roads.bin",
+    "structures": "sj-structures.bin",
+    "railnet": "sj-railnet.bin"
+  }
+}
