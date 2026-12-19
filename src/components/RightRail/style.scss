@@ -1,6 +1,33 @@
-.right-rail{
-  position: absolute;
-  // right: 150px
+.right-rail {
   padding-top: 25px;
   padding-left: 200px;
+
+  @media (max-width: 999px) {
+    display: flex;
+    justify-content: center;
+    gap: clamp(8px, 4vw, 24px);
+    padding-left: 0;
+    position: relative;
+    z-index: 3;
+
+    .social-link {
+      padding: 0;
+
+      a {
+        display: grid;
+        place-items: center;
+        width: 44px;
+        height: 44px;
+      }
+
+      svg {
+        width: 34px;
+        height: 34px;
+      }
+
+      .station-container {
+        display: none;
+      }
+    }
+  }
 }

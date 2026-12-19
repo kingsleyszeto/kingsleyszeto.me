@@ -1,53 +1,54 @@
-div.subway-sign-container{
+.subway-sign-container {
   position: relative;
   opacity: 0;
   z-index: 3;
+  width: min(100%, 400px);
+  container-type: inline-size;
+
+  .station-container {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+}
+
+.subway-sign {
+  display: grid;
+  grid-template-columns: 66% 34%;
+  align-items: center;
+  min-height: 54px;
+  padding-block: 4px;
+  font-family: Helvetica, Arial, sans-serif;
+  text-align: center;
+  background-color: #010203;
+  color: white;
+  line-height: 1.1;
+}
+
+.station-name {
+  // The original name sizes are calibrated for a 400px sign.
+  font-size: 1rem;
+  font-size: max(1rem, var(--name-size) * 0.25cqi);
 
   a {
+    display: block;
+    padding-inline: 2px;
     color: white;
     text-decoration: none;
   }
 }
 
-div.subway-sign{
-  font-family: Helvetica;
-  text-align: center;
-
-  background-color: #010203;
-  color: white;
-
-  line-height: 70px;
-  align-items: center;
-  height: 70px;
-  width: 400px;
-  padding-bottom: 25px;
-}
-
-div.subway-sign.col1{
-  width: 66%;
-  float: left;
-}
-
-div.subway-sign.col2{
-  padding-top: 3px;
-  padding-bottom: 3px;
-  position: relative;
-  background: transparent;
-  height: 100%;
-  width: 33%;
-  float: left;
+.station-marks {
   display: grid;
-  grid-template-columns: 32px 32px 32px 32px;
-  grid-template-rows: 32px 32px;
-  align-items: center;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+  padding-right: 2cqi;
 }
 
-div.station-mark{
-  text-align: center;
-  font-size: 23px;
-  line-height: 30px;
-  color: white;
+.station-mark {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
   border-radius: 50%;
-  height: 30px;
-  width: 30px;   
+  font-size: 5.75cqi;
 }

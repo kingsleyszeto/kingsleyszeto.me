@@ -1,16 +1,21 @@
-.train{
-  height: 0px;
-  width: 0px;
+.train {
   position: relative;
-  
+  height: 0;
+  width: 0;
+
   .train-car {
     position: absolute;
-    top: -15px;
-    left: -295px;
-    height: 30px;
+    left: var(--route-left);
+    top: 0;
     width: 50px;
+    height: 30px;
+    translate: -50% -50%;
     z-index: 1;
-    overflow: clip;
     opacity: 0;
+
+    @media (max-width: 767px) {
+      width: 35px;
+      height: 21px;
+    }
   }
 }

@@ -1,7 +1,15 @@
-.job-desc{
-  padding-top: 15px;
+// Keep the crossing in the gap above the heading, even when it wraps.
+.experience-route {
+  top: 32px;
+}
+
+.job-desc {
+  padding-block: 15px 16px;
   position: relative;
   z-index: 3;
-  background-color: rgba(255,255,255, 0.8);
-  box-shadow: 0px 25px 20px 20px rgb(256 256 256 / 80% );
+  background-color: rgb(255 255 255 / 85%);
+
+  p:last-child {
+    margin-bottom: 0;
+  }
 }

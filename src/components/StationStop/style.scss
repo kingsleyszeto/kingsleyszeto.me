@@ -1,129 +1,56 @@
-.station-container.base{
+.station-container {
   position: relative;
 
-  .station.base{
+  .station {
     position: absolute;
-    top: 17.5px;
-    left: -140px;
-  
-    background: #010203;
-    border-radius: 50%;
-  
+    display: grid;
+    place-items: center;
     width: 40px;
     height: 40px;
-    margin: 0px;
-    padding: 0px;
+    background: #010203;
+    border-radius: 999px;
+    transform: translate(-50%, -50%);
   }
 
-  .inner-stat.base{ 
-    margin-top: 10px;
-    margin-left: 10px;
-    position: absolute;
+  .inner-stat {
+    width: calc(100% - 20px);
+    height: calc(100% - 20px);
     background: white;
-    border-radius: 50%;
-    width: 20px;
-    height: 20px;
+    border-radius: inherit;
   }
-}
 
-// SF mode: pill spanning all 4 interlining tracks
-#site.city-sf .station-container.base {
   .station.base {
-    left: -135px;
+    left: calc(var(--route-left) + 150px);
+    top: 50%;
+  }
+
+  .city-sf & .station.base {
+    left: calc(var(--route-left) + 165px);
     width: 60px;
-    border-radius: 999px;
   }
 
-  .inner-stat.base {
-    width: 40px;
-    border-radius: 999px;
+  .station.t2 {
+    left: -70px;
+    top: -25px;
   }
-}
 
-.station-container.t2{
-  position: relative;
-
-  .station.t2{
-    background: #010203;
-    border-radius: 50%;
-  
-    width: 40px;
-    height: 40px;
-    margin: 0px;
-    padding: 0px;
+  .city-sf & .station.t2 {
+    left: -65px;
   }
-  @media (max-width: 1275px){
-    .station.t2{
-      position: absolute;
-      left: -64px;
-      top: -42px;
+
+  @media (max-width: 767px) {
+    .station.base {
+      width: 30px;
+      height: 30px;
     }
-  }
 
-  @media (min-width: 1276px){
-    .station.t2{
-      position: absolute;
-      left: -64px;
-      top: -42px;
+    .city-sf & .station.base {
+      width: 52px;
     }
-  }
 
-  @media (min-width: 1290px){
-    .station.t2{
-      position: absolute;
-      left: -74px;
-      top: -42px;
+    .inner-stat {
+      width: calc(100% - 14px);
+      height: calc(100% - 14px);
     }
-  }
-
-  @media (min-width: 1325px){
-    .station.t2{
-      position: absolute;
-      left: -84px;
-      top: -42px;
-    }
-  }
-
-  @media (min-width: 1350px){
-    .station.t2{
-      position: absolute;
-      left: -88px;
-      top: -42px;
-    }
-  }
-
-  @media (min-width: 1400px){
-    .station.t2{
-      position: absolute;
-      left: -89px;
-      top: -42px;
-    }
-  }
-
-
-  @media (min-width: 1450px){
-    .station.t2{
-      position: absolute;
-      left: -91px;
-      top: -42px;
-    }
-  }
-
-  @media (min-width: 1500px){
-    .station.t2{
-      position: absolute;
-      left: -92px;
-      top: -42px;
-    }
-  }
-
-  .inner-stat.t2{ 
-    margin-top: 10px;
-    margin-left: 10px;
-    position: absolute;
-    background: white;
-    border-radius: 50%;
-    width: 20px;
-    height: 20px;
   }
 }

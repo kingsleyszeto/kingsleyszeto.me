@@ -56,19 +56,19 @@ function Experience({ city }) {
 
   return (
     <div id="experience">
-      <h2>
-        <strong>Experience & Involvements</strong>
-      </h2>
       {!isSF && (
-        <div className="route-container">
+        <div className="route-container experience-route">
           <svg className="route">
             <path id="route-two" stroke={colors.two} fill="none" d="M -850 315 L 110 315 Q 160 315 160 265 L 160 0 Q 160 -50 210 -50 L 1800 -50" />
             {/* Reverse of route-two — invisible, for reverse-direction trains */}
             <path id="route-two-r" stroke="none" fill="none" d="M 1800 -50 L 210 -50 Q 160 -50 160 0 L 160 265 Q 160 315 110 315 L -850 315" />
           </svg>
+          <Train line="two" amount={NUM_TRAINS.two} color={colors.two} />
         </div>
       )}
-      {!isSF && <Train line="two" amount={NUM_TRAINS.two} color={colors.two} />}
+      <h2>
+        <strong>Experience & Involvements</strong>
+      </h2>
       <StationSign
         name="Rippling - Payroll"
         nameSize={30}

@@ -37,10 +37,10 @@ function StationSign(props) {
     <div className="subway-sign-container">
       <StationStop type={type} />
       <div className="subway-sign">
-        <div className="subway-sign col1">
-          <a target="_blank" href={url} rel="noreferrer"><strong style={{ fontSize: `${nameSize}px` }}>{name}</strong></a>
+        <div className="station-name" style={{ '--name-size': nameSize }}>
+          <a target="_blank" href={url} rel="noreferrer"><strong>{name}</strong></a>
         </div>
-        <div className="subway-sign col2">
+        <div className="station-marks">
           {colors.map((color, index) => (
             TrainLineCircle(color, letters[index], index)
           ))}

@@ -8,5 +8,5 @@ span#hey {
 
 span#name {
   font-family: Oxygen;
-  font-size: 37px;
+  font-size: clamp(28px, 9vw, 37px);
 }

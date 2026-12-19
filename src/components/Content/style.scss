@@ -1,15 +1,16 @@
 .content{
-    font-family: Open Sans;
-    // justify-content: center;
-    max-width: 450px;
-}
+  flex: 0 1 450px;
+  min-width: 0;
+  font-family: 'Open Sans', sans-serif;
+  overflow-wrap: anywhere;
 
-p, span {
-    font-size: 18px;
-}
+  p, span {
+    font-size: clamp(16px, 3.5vw, 18px);
+  }
 
-h2 {
+  h2 {
     font-size: 20px;
+  }
 }
 
 .route-container{
@@ -19,10 +20,10 @@ h2 {
     pointer-events: none;
   
     svg.route{
-      position: relative;
+      position: absolute;
       display: block;
       overflow: visible;
-      left: -270px;
+      left: var(--route-left);
   
       path{
         stroke-width: clamp(8px, 1vw, 10px);
