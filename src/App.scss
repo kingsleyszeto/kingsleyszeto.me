@@ -1,3 +1,13 @@
+@keyframes draw-route {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes reveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
 .page-root {
   position: relative;
   min-height: 100vh;
@@ -113,8 +123,38 @@ body{
     justify-content: center;
     padding-block: 50px 150px;
 
-    p, span, h3, h4, strong {
-      opacity: 0;
+    @media (prefers-reduced-motion: no-preference) {
+      // Normalized lengths keep partially drawn routes in sync across resizes.
+      .route-container path[pathLength] {
+        stroke-dasharray: 1 1;
+        animation: draw-route 4s cubic-bezier(0.37, 0, 0.63, 1) both;
+      }
+
+      .train, .mtr-train {
+        animation: reveal 350ms 3650ms backwards;
+      }
+
+      #about-me > span, h3, .mtr-harbour {
+        animation: reveal 650ms 250ms backwards;
+      }
+
+      .subway-sign-container, .social-link, .mtr-map > rect {
+        animation: reveal 600ms calc(750ms + var(--stop-index, 0) * 250ms) backwards;
+      }
+
+      h2, .job-desc {
+        animation: reveal 600ms calc(1100ms + var(--stop-index, 0) * 250ms) backwards;
+      }
+
+      &.city-hk .job-desc {
+        animation-delay: calc(1350ms + var(--stop-index, 0) * 250ms);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .train, .mtr-train {
+        display: none;
+      }
     }
   }
 

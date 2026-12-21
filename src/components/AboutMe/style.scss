@@ -1,5 +1,17 @@
 div#about-me{
   margin: 25px 0px 35px 0;
+
+  h3 {
+    margin-top: 24px;
+  }
+
+  // Let the curved approach straighten before the first SF or NY stop.
+  .city-sf &,
+  .city-ny & {
+    .route-container, .train {
+      top: -48px;
+    }
+  }
 }
 
 span#hey {

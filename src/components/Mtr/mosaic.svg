@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="80" viewBox="0 0 96 80">
+  <defs>
+    <pattern id="grout" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8V0H8" fill="none" stroke="#080b10" stroke-opacity=".24" stroke-width="1.4"/>
+      <path d="M1 7V1H7" fill="none" stroke="white" stroke-opacity=".22" stroke-width=".65"/>
+    </pattern>
+  </defs>
+  <!-- Irregular glaze, repeated independently of each station's base color. -->
+  <g fill="#fff">
+    <path opacity=".13" d="M16 0h8v8h-8z M56 0h8v8h-8z M8 8h8v8H8z M80 8h8v8h-8z M32 16h8v8h-8z M72 24h8v8h-8z M8 32h8v8H8z M56 40h8v8h-8z M88 48h8v8h-8z M48 56h8v8h-8z M24 64h8v8h-8z M64 72h8v8h-8z"/>
+    <path opacity=".055" d="M32 0h16v8H32z M64 8h8v8h-8z M16 16h8v8h-8z M48 16h8v8h-8z M88 16h8v8h-8z M0 24h8v8H0z M24 24h8v8h-8z M40 32h8v8h-8z M64 32h8v8h-8z M16 40h16v8H16z M72 48h8v8h-8z M32 48h8v8h-8z M8 56h8v8H8z M56 64h8v8h-8z M80 64h8v8h-8z M0 72h8v8H0z M40 72h8v8h-8z"/>
+  </g>
+  <path opacity=".12" d="M0 0h8v8H0z M72 0h8v8h-8z M40 8h8v8h-8z M24 16h8v8h-8z M56 24h8v8h-8z M88 24h8v8h-8z M32 32h8v8h-8z M80 40h8v8h-8z M0 48h8v8H0z M48 48h8v8h-8z M16 56h8v8h-8z M64 56h8v8h-8z M40 64h8v8h-8z M24 72h8v8h-8z M88 72h8v8h-8z"/>
+  <rect width="96" height="80" fill="url(#grout)"/>
+</svg>

@@ -3,6 +3,7 @@ import React from 'react';
 import './style.scss';
 
 import StationStop from '../StationStop';
+import MtrSign from '../Mtr/Sign';
 
 function TrainLineCircle(color, letter, index) {
   if (color === 'FCCC0A' || color === 'F9E300' || color === '010203') {
@@ -31,7 +32,10 @@ function StationSign(props) {
     letters,
     url,
     type,
+    mtr,
   } = props;
+
+  if (mtr) return <MtrSign code={mtr} name={name} url={url} />;
 
   return (
     <div className="subway-sign-container">

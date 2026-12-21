@@ -27,6 +27,8 @@ const sfPalette = (count, offset = 0) => Array.from(
 
 function Experience({ city }) {
   const isSF = city === 'sf';
+  const isNY = city === 'ny';
+  const isHK = city === 'hk';
   const pathTwo = useRef(null);
   const pathThree = useRef(null);
   const pathFour = useRef(null);
@@ -46,7 +48,7 @@ function Experience({ city }) {
   useEffect(() => {
     if (isSF) {
       runTrains('five', animationRef, pathFive, 'route-five', pathFiveR, 'route-five-r');
-    } else {
+    } else if (isNY) {
       runTrains('two', animationRef, pathTwo, 'route-two', pathTwoR, 'route-two-r');
       runTrains('three', animationRef, pathThree, 'route-three', pathThreeR, 'route-three-r');
       runTrains('four', animationRef, pathFour, 'route-four', pathFourR, 'route-four-r');
@@ -56,10 +58,10 @@ function Experience({ city }) {
 
   return (
     <div id="experience">
-      {!isSF && (
+      {isNY && (
         <div className="route-container experience-route">
           <svg className="route">
-            <path id="route-two" stroke={colors.two} fill="none" d="M -850 315 L 110 315 Q 160 315 160 265 L 160 0 Q 160 -50 210 -50 L 1800 -50" />
+            <path pathLength="1" id="route-two" stroke={colors.two} fill="none" d="M -850 315 L 110 315 Q 160 315 160 265 L 160 0 Q 160 -50 210 -50 L 1800 -50" />
             {/* Reverse of route-two — invisible, for reverse-direction trains */}
             <path id="route-two-r" stroke="none" fill="none" d="M 1800 -50 L 210 -50 Q 160 -50 160 0 L 160 265 Q 160 315 110 315 L -850 315" />
           </svg>
@@ -70,6 +72,7 @@ function Experience({ city }) {
         <strong>Experience & Involvements</strong>
       </h2>
       <StationSign
+        mtr={isHK && 'SYP'}
         name="Rippling - Payroll"
         nameSize={30}
         colors={isSF ? sfPalette(8, 0) : [
@@ -91,6 +94,7 @@ function Experience({ city }) {
         </p>
       </JobDesc>
       <StationSign
+        mtr={isHK && 'ADM'}
         name="Coinbase - Risk"
         nameSize={32}
         colors={isSF ? sfPalette(8, 1) : [
@@ -115,7 +119,7 @@ function Experience({ city }) {
       {isSF && (
         <div className="route-container">
           <svg className="route">
-            <path id="route-five" stroke={SF_TRAM_COLOR} fill="none" d="M -1000 38 L 820 38 Q 855 38 855 8 L 855 -2000" />
+            <path pathLength="1" id="route-five" stroke={SF_TRAM_COLOR} fill="none" d="M -1000 38 L 820 38 Q 855 38 855 8 L 855 -2000" />
             {/* Reverse of route-five — invisible, for reverse-direction trains */}
             <path id="route-five-r" stroke="none" fill="none" d="M 855 -2000 L 855 8 Q 855 38 820 38 L -1000 38" />
           </svg>
@@ -123,6 +127,7 @@ function Experience({ city }) {
       )}
       {isSF && <Train line="five" amount={NUM_TRAINS.five} color={SF_TRAM_COLOR} />}
       <StationSign
+        mtr={isHK && 'CAB'}
         name="Coinbase - Card"
         nameSize={32}
         colors={isSF ? sfPalette(8, 2) : [
@@ -145,6 +150,7 @@ function Experience({ city }) {
         </p>
       </JobDesc>
       <StationSign
+        mtr={isHK && 'CEN'}
         name="Coinbase"
         nameSize={52}
         colors={isSF ? sfPalette(8, 3) : [
@@ -166,6 +172,7 @@ function Experience({ city }) {
         </p>
       </JobDesc>
       <StationSign
+        mtr={isHK && 'POA'}
         name="Policygenius"
         nameSize={40}
         colors={isSF ? sfPalette(8, 4) : [
@@ -189,6 +196,7 @@ function Experience({ city }) {
         </p>
       </JobDesc>
       <StationSign
+        mtr={isHK && 'TST'}
         name="OpenAQ"
         nameSize={55}
         colors={isSF ? sfPalette(8, 0) : [
@@ -211,17 +219,18 @@ function Experience({ city }) {
           with other cool HackNY fellows.
         </p>
       </JobDesc>
-      {!isSF && (
+      {isNY && (
         <div className="route-container">
           <svg className="route">
-            <path id="route-three" stroke={colors.three} fill="none" d="M -1005 38 L 795 38 Q 845 38 845 -12 L 845 -2000" />
+            <path pathLength="1" id="route-three" stroke={colors.three} fill="none" d="M -1005 38 L 795 38 Q 845 38 845 -12 L 845 -2000" />
             {/* Reverse of route-three — invisible, for reverse-direction trains */}
             <path id="route-three-r" stroke="none" fill="none" d="M 845 -2000 L 845 -12 Q 845 38 795 38 L -1005 38" />
           </svg>
         </div>
       )}
-      {!isSF && <Train line="three" amount={NUM_TRAINS.three} color={colors.three} />}
+      {isNY && <Train line="three" amount={NUM_TRAINS.three} color={colors.three} />}
       <StationSign
+        mtr={isHK && 'MOK'}
         name="HackNY"
         nameSize={55}
         colors={isSF ? sfPalette(8, 1) : [
@@ -245,6 +254,7 @@ function Experience({ city }) {
         </p>
       </JobDesc>
       <StationSign
+        mtr={isHK && 'KOT'}
         name="Hack At UCI"
         nameSize={43}
         colors={isSF ? sfPalette(7, 2) : [
@@ -267,6 +277,7 @@ function Experience({ city }) {
         </p>
       </JobDesc>
       <StationSign
+        mtr={isHK && 'CHH'}
         name="MissionBit"
         nameSize={47}
         colors={isSF ? sfPalette(7, 3) : [
@@ -289,6 +300,7 @@ function Experience({ city }) {
         </p>
       </JobDesc>
       <StationSign
+        mtr={isHK && 'MEF'}
         name="UCI Earth Systems"
         nameSize={27}
         colors={isSF ? sfPalette(8, 4) : [
@@ -310,10 +322,10 @@ function Experience({ city }) {
           by Professor Mike Pritchard and PhD Candidate Megan Fowler.
         </p>
       </JobDesc>
-      {!isSF && (
+      {isNY && (
         <div className="route-container">
           <svg className="route">
-            <path id="route-four" stroke={colors.four} fill="none" d="M -1000 -1637 L 90 -1637 Q 140 -1637 140 -1587 L 140 -740 Q 140 -640 240 -540 L 1240 460" />
+            <path pathLength="1" id="route-four" stroke={colors.four} fill="none" d="M -1000 -1637 L 90 -1637 Q 140 -1637 140 -1587 L 140 -740 Q 140 -640 240 -540 L 1240 460" />
             {/* Reverse of route-four — invisible, for reverse-direction trains */}
             <path
               id="route-four-r"
@@ -324,7 +336,7 @@ function Experience({ city }) {
           </svg>
         </div>
       )}
-      {!isSF && <Train line="four" amount={NUM_TRAINS.four} color={colors.four} />}
+      {isNY && <Train line="four" amount={NUM_TRAINS.four} color={colors.four} />}
     </div>
   );
 }

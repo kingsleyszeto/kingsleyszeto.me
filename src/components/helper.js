@@ -26,49 +26,6 @@ function sampleExpInterval(rate) {
   return -Math.log(Math.random()) / rate;
 }
 
-export function spawnContent(animationRef) {
-  let start = 0;
-  const content = document.querySelectorAll('span, p, h3, h4, strong');
-  animationRef.current = anime.timeline({
-    duration: 1750,
-    autoplay: true,
-    delay: 250,
-  });
-  content.forEach((contentItem) => {
-    animationRef.current.add({
-      targets: contentItem,
-      opacity: 1,
-    }, start);
-    start += 50;
-  });
-}
-
-export function spawnLines(animationRef) {
-  animationRef.current = anime({
-    targets: 'svg.route path',
-    strokeDashoffset: [anime.setDashoffset, 0],
-    easing: 'easeInOutSine',
-    duration: 4000,
-  });
-}
-
-export function spawnClass(animationRef, type) {
-  const stations = document.querySelectorAll(`.${type}`);
-  let start = 0;
-  animationRef.current = anime.timeline({
-    duration: 5000,
-    autoplay: true,
-    delay: 750,
-  });
-  stations.forEach((station) => {
-    animationRef.current.add({
-      targets: station,
-      opacity: 1,
-    }, start);
-    start += 250;
-  });
-}
-
 // Poisson-based train runner: 3 trains spawn in each direction independently.
 // Inter-arrival times are drawn from Exp(rate) where rate = 3/dur, so on average
 // 3 trains are in transit simultaneously per direction.

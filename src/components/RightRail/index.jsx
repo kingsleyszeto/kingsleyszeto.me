@@ -1,15 +1,10 @@
-import React, { useEffect, useRef } from 'react';
+import React from 'react';
 import './style.scss';
 
 import Col from 'react-bootstrap/Col';
 import IconStop from '../IconStop';
-import { spawnClass } from '../helper';
 
 function RightRail() {
-  const stationStopAnimationRef = useRef(null);
-  useEffect(() => {
-    spawnClass(stationStopAnimationRef, 'social-link');
-  }, []);
   return (
     <Col className="social-rail">
       <div className="right-rail">
