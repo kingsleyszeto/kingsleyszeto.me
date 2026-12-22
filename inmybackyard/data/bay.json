@@ -1,13 +1,13 @@
 {
   "id": "bay",
   "name": "SF & Oakland",
-  "width": 2035,
-  "height": 1099,
+  "width": 2034,
+  "height": 1431,
   "tileMeters": 16,
   "bbox": [
     37.703,
     -122.522,
-    37.862,
+    37.91,
     -122.152
   ],
   "population": 1480000,
@@ -209,8 +209,8 @@
   ],
   "ground": {
     "cell": 2,
-    "width": 16280,
-    "height": 8792,
+    "width": 16272,
+    "height": 11448,
     "format": "u8gz"
   },
   "files": {

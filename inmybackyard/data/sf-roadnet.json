@@ -1,6 +1,6 @@
 {
  "region": "sf",
- "built": "2026-12-17T06:07:52.283Z",
+ "built": "2026-12-21T11:09:15.968Z",
  "source": "OpenStreetMap via Overpass (data/raw/sf-roadnet)",
  "frame": "x east, y south, metres from the region bbox NW corner (as build-city.mjs); z metres above sea level",
  "counts": {
@@ -14,7 +14,7 @@
  },
  "bytes": {
   "raw": 3743188,
-  "gzip": 2265367
+  "gzip": 2265398
  },
  "droppedWays": {
   "highway=service": 1435,
@@ -57,8 +57,8 @@
   "railway=tram/spur": 5
  },
  "km": {
-  "total": 2554.1,
-  "car": 2324.5,
+  "total": 2553.9,
+  "car": 2324.3,
   "busOnly": 22.7,
   "track": 206.9,
   "bridgeTagged": 72.7,
@@ -67,11 +67,11 @@
   "roadBridge": 67.2,
   "roadTunnel": 5.3,
   "trackTunnel": 65.9,
-  "deckMoreThan3mAboveGround": 94.9,
-  "deckMoreThan10mAboveGround": 58.1,
-  "belowGroundMoreThan3m": 92.3,
-  "approachEmbankments": 111.4,
-  "oneway": 736.6,
+  "deckMoreThan3mAboveGround": 95.4,
+  "deckMoreThan10mAboveGround": 58.4,
+  "belowGroundMoreThan3m": 92.2,
+  "approachEmbankments": 112.1,
+  "oneway": 736.5,
   "byClass": {
    "unclassified": {
     "edges": 729,
@@ -79,7 +79,7 @@
    },
    "service": {
     "edges": 9531,
-    "km": 368.3
+    "km": 368.1
    },
    "residential": {
     "edges": 13061,
@@ -99,7 +99,7 @@
    },
    "motorway": {
     "edges": 727,
-    "km": 130.6
+    "km": 130.5
    },
    "trunk": {
     "edges": 449,
@@ -144,8 +144,8 @@
    "largestNodeShare": 0.9689,
    "edgesInLargest": 34384,
    "edges": 35197,
-   "kmInLargest": 2252.8,
-   "km": 2324.5
+   "kmInLargest": 2252.5,
+   "km": 2324.3
   },
   "bus": {
    "arcs": 59602,
@@ -155,8 +155,8 @@
    "largestNodeShare": 0.9694,
    "edgesInLargest": 34803,
    "edges": 35612,
-   "kmInLargest": 2275.3,
-   "km": 2347
+   "kmInLargest": 2275.1,
+   "km": 2346.7
   },
   "largestCarIslandsOutsideMain": [
    {
@@ -261,7 +261,7 @@
  },
  "layeredCrossings": {
   "total": 2568,
-  "ok": 2392,
+  "ok": 2393,
   "violations": [
    {
     "lat": 37.70502,
@@ -339,12 +339,12 @@
     "clearance": 1.6
    }
   ],
-  "violationCount": 176,
+  "violationCount": 175,
   "stackedVertices": 993
  },
  "structureGrades": {
-  "over8pct": 194,
-  "over12pct": 50,
+  "over8pct": 218,
+  "over12pct": 41,
   "worst": [
    {
     "way": 1540686845,
@@ -634,7 +634,7 @@
     8921938
    ],
    "points": 159,
-   "zMin": 58.4,
+   "zMin": 54.1,
    "zMax": 72,
    "relMin": 28,
    "relMax": 72,
@@ -648,7 +648,7 @@
     {
      "lon": -122.39073,
      "lat": 37.7862,
-     "z": 58.4,
+     "z": 54.1,
      "ground": 20.8
     }
    ],
@@ -665,7 +665,7 @@
     661905446
    ],
    "points": 157,
-   "zMin": 49.5,
+   "zMin": 46.8,
    "zMax": 63,
    "relMin": 18.8,
    "relMax": 63,
@@ -673,7 +673,7 @@
     {
      "lon": -122.39037,
      "lat": 37.78648,
-     "z": 49.9,
+     "z": 46.8,
      "ground": 5.4
     },
     {

@@ -3,15 +3,15 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>BaySim · rezone the Bay</title>
-    <script type="module" crossorigin src="/inmybackyard/assets/index-CZvKZAqd.js"></script>
-    <link rel="stylesheet" crossorigin href="/inmybackyard/assets/index-DcruFk5u.css">
+    <title>In My Backyard</title>
+    <script type="module" crossorigin src="/inmybackyard/assets/index-BhRTZAth.js"></script>
+    <link rel="stylesheet" crossorigin href="/inmybackyard/assets/index-BaJmswMr.css">
   </head>
   <body>
     <canvas id="map"></canvas>
 
     <div id="loading">
-      <div class="logo">BaySim</div>
+      <div class="logo">In My Backyard</div>
       <div id="loading-city"></div>
       <progress id="loading-progress" aria-label="Map loading progress" max="100" value="0"></progress>
       <div class="loading-stage">
@@ -23,7 +23,7 @@
 
     <header id="top">
       <div class="brand">
-        <span class="logo">BaySim</span>
+        <span class="logo">In My Backyard</span>
         <span id="region-name">San Francisco</span>
       </div>
       <div class="clock">
@@ -43,7 +43,14 @@
       <label class="jump">
         <select id="jump" aria-label="Jump to neighborhood"></select>
       </label>
+      <button id="hide-ui" title="Hide UI" aria-label="Hide UI">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+        </svg>
+        <span>Hide UI</span>
+      </button>
     </header>
+    <button id="show-ui" hidden title="Show UI (Esc)">Show UI</button>
 
     <aside id="stats">
       <div class="stat"><span>Population</span><b id="pop">—</b></div>
@@ -55,16 +62,15 @@
         <div class="bar r" title="Housing"><i id="d-res"></i><label>H</label></div>
         <div class="bar c" title="Retail"><i id="d-retail"></i><label>R</label></div>
         <div class="bar o" title="Office"><i id="d-office"></i><label>O</label></div>
-        <div class="bar i" title="PDR"><i id="d-pdr"></i><label>P</label></div>
+        <div class="bar i" title="Production, distribution and repair demand (workshops, warehouses and light industry)"><i id="d-pdr"></i><label>PDR</label></div>
       </div>
       <div class="views" role="group" aria-label="View">
         <button data-view="city" class="on">City</button>
         <button data-view="zones">Zones</button>
-        <button data-view="real" title="The original city zoning, as standard districts">Real zoning</button>
         <button data-view="height" title="Height limits">Height</button>
       </div>
       <div id="legend"></div>
-      <button id="reset-map" class="debug" title="Debug: discard this save and reload the real city">↺ Reset map</button>
+      <button id="reset-map" class="debug" title="Start a new city, in Hard or Sandbox mode">↺ New city</button>
     </aside>
 
     <div id="info" hidden></div>

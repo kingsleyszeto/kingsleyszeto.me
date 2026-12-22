@@ -1,12 +1,12 @@
 {
  "id": "bay",
- "width": 2035,
- "height": 1099,
+ "width": 2034,
+ "height": 1431,
  "tileMeters": 16,
  "bbox": [
   37.703,
   -122.522,
-  37.862,
+  37.91,
   -122.152
  ],
  "layers": [
@@ -274,6 +274,7 @@
   "Oakland D-DT-PM",
   "Oakland D-DT-CW",
   "Oakland D-DT-CPW",
+  "OSM open space (no city zoning data)",
   "OSM landuse (no city zoning data)"
  ],
  "sources": {
@@ -286,335 +287,350 @@
    "HeightAreas_LakeMerritt",
    "Height_DTbase_Eff20240829",
    "HeightDowntownZIP_Eff20240829"
+  ],
+  "nycZoning": [
+   "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/nyzd/FeatureServer/0",
+   "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/nyco/FeatureServer/0",
+   "https://services5.arcgis.com/GfwWNkhOj9bNBqoJ/arcgis/rest/services/nysp/FeatureServer/0"
   ]
  },
  "stats": {
   "districts": {
    "inferred": {
+    "OS": {
+     "tiles": 271266,
+     "km2": 69.44,
+     "pct": 49.29
+    },
     "RS": {
-     "tiles": 95129,
-     "km2": 24.35,
-     "pct": 71.67
+     "tiles": 217035,
+     "km2": 55.56,
+     "pct": 39.44
     },
     "MXC": {
-     "tiles": 19081,
-     "km2": 4.88,
-     "pct": 14.38
+     "tiles": 29611,
+     "km2": 7.58,
+     "pct": 5.38
     },
     "PDR": {
-     "tiles": 17158,
-     "km2": 4.39,
-     "pct": 12.93
+     "tiles": 22647,
+     "km2": 5.8,
+     "pct": 4.12
     },
     "INST": {
-     "tiles": 1357,
-     "km2": 0.35,
-     "pct": 1.02
+     "tiles": 9763,
+     "km2": 2.5,
+     "pct": 1.77
     }
    },
    "oak": {
     "RS": {
-     "tiles": 169980,
-     "km2": 43.51,
-     "pct": 34.82
+     "tiles": 184650,
+     "km2": 47.27,
+     "pct": 36.41
     },
     "PORT": {
-     "tiles": 73703,
+     "tiles": 73692,
      "km2": 18.87,
-     "pct": 15.1
+     "pct": 14.53
     },
     "R2": {
-     "tiles": 54109,
+     "tiles": 54093,
      "km2": 13.85,
-     "pct": 11.08
+     "pct": 10.67
     },
     "RM": {
-     "tiles": 51609,
+     "tiles": 51615,
      "km2": 13.21,
-     "pct": 10.57
+     "pct": 10.18
     },
     "OS": {
-     "tiles": 31644,
-     "km2": 8.1,
-     "pct": 6.48
+     "tiles": 36092,
+     "km2": 9.24,
+     "pct": 7.12
     },
     "MXC": {
-     "tiles": 27580,
+     "tiles": 27597,
      "km2": 7.06,
-     "pct": 5.65
+     "pct": 5.44
     },
     "PDR": {
-     "tiles": 25890,
-     "km2": 6.63,
-     "pct": 5.3
+     "tiles": 25871,
+     "km2": 6.62,
+     "pct": 5.1
     },
     "IND": {
-     "tiles": 16747,
-     "km2": 4.29,
-     "pct": 3.43
+     "tiles": 16674,
+     "km2": 4.27,
+     "pct": 3.29
     },
     "MXD": {
-     "tiles": 13141,
+     "tiles": 13120,
      "km2": 3.36,
-     "pct": 2.69
+     "pct": 2.59
     },
     "MXN": {
-     "tiles": 10937,
-     "km2": 2.8,
-     "pct": 2.24
+     "tiles": 10874,
+     "km2": 2.78,
+     "pct": 2.14
     },
     "RMR": {
-     "tiles": 10207,
+     "tiles": 10214,
      "km2": 2.61,
-     "pct": 2.09
+     "pct": 2.01
     },
     "RHR": {
-     "tiles": 1457,
+     "tiles": 1458,
      "km2": 0.37,
-     "pct": 0.3
+     "pct": 0.29
     },
     "INST": {
-     "tiles": 1177,
+     "tiles": 1179,
      "km2": 0.3,
-     "pct": 0.24
+     "pct": 0.23
     }
    },
    "sf": {
     "OS": {
-     "tiles": 89268,
+     "tiles": 89252,
      "km2": 22.85,
-     "pct": 25.52
+     "pct": 25.51
     },
     "RS": {
-     "tiles": 85940,
-     "km2": 22,
-     "pct": 24.57
+     "tiles": 86013,
+     "km2": 22.02,
+     "pct": 24.58
     },
     "R2": {
-     "tiles": 34937,
-     "km2": 8.94,
-     "pct": 9.99
+     "tiles": 34862,
+     "km2": 8.92,
+     "pct": 9.96
     },
     "RM": {
-     "tiles": 27538,
-     "km2": 7.05,
-     "pct": 7.87
+     "tiles": 27645,
+     "km2": 7.08,
+     "pct": 7.9
     },
     "MXN": {
-     "tiles": 22680,
-     "km2": 5.81,
-     "pct": 6.48
+     "tiles": 22724,
+     "km2": 5.82,
+     "pct": 6.49
     },
     "RMR": {
-     "tiles": 21522,
+     "tiles": 21528,
      "km2": 5.51,
      "pct": 6.15
     },
     "INST": {
-     "tiles": 20994,
-     "km2": 5.37,
-     "pct": 6
+     "tiles": 21035,
+     "km2": 5.38,
+     "pct": 6.01
     },
     "MXC": {
-     "tiles": 16162,
-     "km2": 4.14,
-     "pct": 4.62
+     "tiles": 16108,
+     "km2": 4.12,
+     "pct": 4.6
     },
     "PDR": {
-     "tiles": 15417,
-     "km2": 3.95,
-     "pct": 4.41
+     "tiles": 15461,
+     "km2": 3.96,
+     "pct": 4.42
     },
     "PORT": {
-     "tiles": 6128,
-     "km2": 1.57,
-     "pct": 1.75
+     "tiles": 6101,
+     "km2": 1.56,
+     "pct": 1.74
     },
     "MXD": {
-     "tiles": 5227,
-     "km2": 1.34,
-     "pct": 1.49
+     "tiles": 5275,
+     "km2": 1.35,
+     "pct": 1.51
     },
     "OFC": {
-     "tiles": 2807,
+     "tiles": 2793,
      "km2": 0.72,
      "pct": 0.8
     },
     "RHR": {
-     "tiles": 1212,
-     "km2": 0.31,
-     "pct": 0.35
+     "tiles": 1138,
+     "km2": 0.29,
+     "pct": 0.33
     }
    }
   },
   "heights": {
    "inferred": {
     "default": {
-     "tiles": 132725,
-     "km2": 33.98,
-     "pct": 100
+     "tiles": 279056,
+     "km2": 71.44,
+     "pct": 50.71
+    },
+    "OS": {
+     "tiles": 271266,
+     "km2": 69.44,
+     "pct": 49.29
     }
    },
    "oak": {
     "30": {
-     "tiles": 169978,
-     "km2": 43.51,
-     "pct": 34.82
+     "tiles": 184649,
+     "km2": 47.27,
+     "pct": 36.41
     },
     "35": {
-     "tiles": 103830,
-     "km2": 26.58,
-     "pct": 21.27
+     "tiles": 103785,
+     "km2": 26.57,
+     "pct": 20.47
     },
     "40": {
-     "tiles": 4535,
-     "km2": 1.16,
-     "pct": 0.93
+     "tiles": 4557,
+     "km2": 1.17,
+     "pct": 0.9
     },
     "45": {
-     "tiles": 34873,
+     "tiles": 34882,
      "km2": 8.93,
-     "pct": 7.14
+     "pct": 6.88
     },
     "55": {
-     "tiles": 2798,
+     "tiles": 2806,
      "km2": 0.72,
-     "pct": 0.57
+     "pct": 0.55
     },
     "65": {
-     "tiles": 11939,
+     "tiles": 11943,
      "km2": 3.06,
-     "pct": 2.45
+     "pct": 2.36
     },
     "75": {
-     "tiles": 25,
+     "tiles": 26,
      "km2": 0.01,
      "pct": 0.01
     },
     "85": {
-     "tiles": 37059,
-     "km2": 9.49,
-     "pct": 7.59
+     "tiles": 36993,
+     "km2": 9.47,
+     "pct": 7.29
     },
     "130": {
-     "tiles": 1496,
+     "tiles": 1487,
      "km2": 0.38,
-     "pct": 0.31
+     "pct": 0.29
     },
     "160": {
-     "tiles": 2529,
+     "tiles": 2525,
      "km2": 0.65,
-     "pct": 0.52
+     "pct": 0.5
     },
     "200": {
-     "tiles": 67,
+     "tiles": 70,
      "km2": 0.02,
      "pct": 0.01
     },
     "240": {
-     "tiles": 2498,
+     "tiles": 2488,
      "km2": 0.64,
-     "pct": 0.51
+     "pct": 0.49
     },
     "400": {
-     "tiles": 387,
+     "tiles": 379,
      "km2": 0.1,
-     "pct": 0.08
+     "pct": 0.07
     },
     "no limit": {
-     "tiles": 84523,
-     "km2": 21.64,
-     "pct": 17.31
+     "tiles": 84447,
+     "km2": 21.62,
+     "pct": 16.65
     },
     "OS": {
-     "tiles": 31644,
-     "km2": 8.1,
-     "pct": 6.48
+     "tiles": 36092,
+     "km2": 9.24,
+     "pct": 7.12
     }
    },
    "sf": {
     "30": {
-     "tiles": 1533,
-     "km2": 0.39,
+     "tiles": 1546,
+     "km2": 0.4,
      "pct": 0.44
     },
     "35": {
-     "tiles": 86051,
-     "km2": 22.03,
-     "pct": 24.6
+     "tiles": 86109,
+     "km2": 22.04,
+     "pct": 24.61
     },
     "40": {
-     "tiles": 82214,
-     "km2": 21.05,
-     "pct": 23.5
+     "tiles": 82268,
+     "km2": 21.06,
+     "pct": 23.51
     },
     "45": {
-     "tiles": 12143,
-     "km2": 3.11,
-     "pct": 3.47
+     "tiles": 12065,
+     "km2": 3.09,
+     "pct": 3.45
     },
     "55": {
-     "tiles": 4498,
-     "km2": 1.15,
-     "pct": 1.29
+     "tiles": 4567,
+     "km2": 1.17,
+     "pct": 1.31
     },
     "65": {
-     "tiles": 26416,
-     "km2": 6.76,
-     "pct": 7.55
+     "tiles": 26465,
+     "km2": 6.78,
+     "pct": 7.56
     },
     "75": {
-     "tiles": 4877,
+     "tiles": 4867,
      "km2": 1.25,
      "pct": 1.39
     },
     "85": {
-     "tiles": 13921,
-     "km2": 3.56,
-     "pct": 3.98
+     "tiles": 13874,
+     "km2": 3.55,
+     "pct": 3.96
     },
     "105": {
-     "tiles": 2965,
+     "tiles": 2980,
      "km2": 0.76,
      "pct": 0.85
     },
     "130": {
-     "tiles": 3974,
+     "tiles": 3985,
      "km2": 1.02,
      "pct": 1.14
     },
     "160": {
-     "tiles": 1282,
+     "tiles": 1299,
      "km2": 0.33,
      "pct": 0.37
     },
     "200": {
-     "tiles": 808,
+     "tiles": 810,
      "km2": 0.21,
      "pct": 0.23
     },
     "240": {
-     "tiles": 1368,
+     "tiles": 1370,
      "km2": 0.35,
      "pct": 0.39
     },
     "300": {
-     "tiles": 1809,
+     "tiles": 1795,
      "km2": 0.46,
-     "pct": 0.52
+     "pct": 0.51
     },
     "400": {
-     "tiles": 1010,
-     "km2": 0.26,
-     "pct": 0.29
+     "tiles": 974,
+     "km2": 0.25,
+     "pct": 0.28
     },
     "550": {
-     "tiles": 179,
+     "tiles": 177,
      "km2": 0.05,
      "pct": 0.05
     },
     "700": {
-     "tiles": 68,
+     "tiles": 63,
      "km2": 0.02,
      "pct": 0.02
     },
@@ -624,229 +640,235 @@
      "pct": 0
     },
     "OS": {
-     "tiles": 89798,
+     "tiles": 89805,
      "km2": 22.99,
-     "pct": 25.67
+     "pct": 25.66
     },
     "special": {
-     "tiles": 14901,
+     "tiles": 14899,
      "km2": 3.81,
      "pct": 4.26
     }
    }
   },
   "codes": {
+   "OSM open space (no city zoning data)": {
+    "OS": 271266
+   },
    "OSM landuse (no city zoning data)": {
-    "RS": 95129,
-    "MXC": 19081,
-    "PDR": 17158,
-    "INST": 1357
+    "RS": 217035,
+    "PDR": 22647,
+    "MXC": 29611,
+    "INST": 9763
    },
-   "Oakland RH-4": {
-    "RS": 49400
-   },
-   "Oakland RH-3": {
-    "RS": 16508
+   "Oakland RH-1": {
+    "RS": 20843
    },
    "Oakland OS (RCA)": {
-    "OS": 15573
+    "OS": 20028
    },
    "Oakland RH-2": {
-    "RS": 1556
+    "RS": 2218
+   },
+   "Oakland RH-3": {
+    "RS": 17489
+   },
+   "Oakland RH-4": {
+    "RS": 49908
    },
    "Oakland RU-3": {
-    "RMR": 4823
+    "RMR": 4829
    },
    "Oakland RM-2": {
-    "R2": 47678
+    "R2": 47655
    },
    "Oakland RD": {
-    "RS": 94300
+    "RS": 94192
    },
    "Oakland RM-1": {
-    "R2": 6431
+    "R2": 6438
    },
    "Oakland CN-2": {
-    "MXN": 2558
+    "MXN": 2545
    },
    "Oakland CN-3": {
-    "MXN": 5870
+    "MXN": 5829
    },
    "Oakland RM-4": {
-    "RM": 17224
+    "RM": 17193
    },
    "Oakland CN-1": {
-    "MXN": 1951
+    "MXN": 1948
    },
    "Oakland OS (NP)": {
-    "OS": 2479
+    "OS": 2473
    },
    "Oakland CC-2": {
-    "MXC": 8269
+    "MXC": 8302
    },
    "Oakland HBX-2": {
-    "MXC": 5052
+    "MXC": 5070
    },
    "Oakland OS (AF)": {
-    "OS": 719
+    "OS": 720
    },
    "Oakland RM-3": {
-    "RM": 27544
+    "RM": 27574
    },
    "Oakland OS (SU)": {
-    "OS": 967
+    "OS": 983
    },
    "Oakland RU-4": {
-    "RMR": 4098
+    "RMR": 4089
    },
    "Oakland OS (RSP)": {
-    "OS": 4800
+    "OS": 4779
    },
    "Oakland RU-5": {
-    "MXC": 2926
-   },
-   "Oakland OS (PMP)": {
-    "OS": 58
+    "MXC": 2925
    },
    "Oakland HBX-1": {
-    "MXC": 606
+    "MXC": 610
+   },
+   "Oakland OS (PMP)": {
+    "OS": 54
    },
    "Oakland OS (CP)": {
-    "OS": 1537
+    "OS": 1545
    },
    "Oakland S-15": {
-    "MXC": 1333
+    "MXC": 1328
    },
    "Oakland OS (LP)": {
-    "OS": 865
+    "OS": 874
    },
    "Oakland CN-4": {
-    "MXN": 558
+    "MXN": 552
    },
    "Oakland RU-2": {
-    "RM": 4690
+    "RM": 4711
    },
    "Oakland S-1": {
-    "INST": 1110
+    "INST": 1109
    },
    "Oakland RU-1": {
-    "RM": 2024
+    "RM": 2008
    },
    "Oakland OS (AMP)": {
-    "OS": 83
+    "OS": 87
    },
    "TI-OS": {
-    "OS": 3902
+    "OS": 3898
    },
    "Oakland M-40": {
-    "PORT": 10385
+    "PORT": 10391
    },
    "Oakland CR-1": {
-    "MXD": 2312
+    "MXD": 2310
    },
    "TI-PCI": {
-    "INST": 348
+    "INST": 347
    },
    "Oakland IG": {
-    "PORT": 58130,
-    "IND": 14141
+    "PORT": 58119,
+    "IND": 14072
    },
    "TI-R": {
-    "RMR": 989
+    "RMR": 978
    },
    "Oakland CIX-1D": {
-    "PDR": 497
+    "PDR": 493
    },
    "Oakland D-KP-3": {
-    "MXC": 192
+    "MXC": 194
    },
    "Oakland HBX-4": {
-    "MXC": 442
+    "MXC": 447
    },
    "Oakland D-KP-1": {
-    "INST": 67
+    "INST": 70
    },
    "Oakland D-KP-4": {
     "RMR": 12
    },
    "Oakland D-GI": {
-    "PORT": 2860
+    "PORT": 2851
    },
    "Oakland D-KP-2": {
-    "RMR": 179
+    "RMR": 180
    },
    "Job Corps": {
-    "INST": 567
+    "INST": 568
    },
    "Oakland CIX-1": {
     "PDR": 2431
    },
    "Oakland CIX-1A": {
-    "PDR": 1479
+    "PDR": 1491
    },
    "Oakland D-BV-4": {
-    "MXC": 298
+    "MXC": 292
    },
    "Oakland D-BV-3": {
-    "MXC": 582
+    "MXC": 577
    },
    "Oakland CIX-1B": {
-    "PDR": 2071
+    "PDR": 2058
    },
    "Oakland CIX-1C": {
-    "PDR": 1635
+    "PDR": 1630
    },
    "TI-MU": {
     "MXC": 591
    },
    "Oakland D-WS-8": {
-    "PDR": 52
+    "PDR": 51
    },
    "Oakland D-WS-7": {
-    "PDR": 53
+    "PDR": 52
    },
    "Oakland D-DT-RX": {
-    "RHR": 1182
+    "RHR": 1186
    },
    "Oakland S-16-B": {
-    "PDR": 681
+    "PDR": 684
    },
    "Oakland D-DT-C": {
-    "MXD": 4788
+    "MXD": 4769
    },
    "Oakland D-DT-CX": {
-    "MXD": 3743
+    "MXD": 3738
    },
    "Oakland D-WS-6": {
-    "MXC": 54
+    "MXC": 50
    },
    "YBI-OS": {
-    "OS": 1097
+    "OS": 1094
    },
    "Oakland D-WS-5": {
     "MXC": 16
    },
    "Oakland D-BV-1": {
-    "RMR": 325
+    "RMR": 329
    },
    "Oakland D-WS-4": {
     "RMR": 117
    },
    "Oakland D-WS-9": {
-    "RM": 17
+    "RM": 18
    },
    "Oakland D-DT-AG": {
-    "MXC": 116
+    "MXC": 118
    },
    "P": {
-    "INST": 20001,
-    "OS": 83943
+    "INST": 20037,
+    "OS": 83926
    },
    "Oakland D-BV-2": {
-    "MXC": 253
+    "MXC": 251
    },
    "Oakland D-WS-1": {
-    "RM": 46
+    "RM": 48
    },
    "Oakland D-WS-3": {
     "RMR": 108
@@ -855,440 +877,434 @@
     "MXN": 101
    },
    "Oakland D-WS-2": {
-    "RM": 64
+    "RM": 63
    },
    "YBI-PCI": {
-    "INST": 34
+    "INST": 40
    },
    "Oakland D-DT-P": {
-    "MXD": 787
+    "MXD": 797
    },
    "YBI-R": {
-    "RM": 185
+    "RM": 186
    },
    "Oakland D-DT-R": {
-    "RHR": 275
+    "RHR": 272
    },
    "C-2": {
-    "MXC": 3668
+    "MXC": 3653
    },
    "M-1": {
-    "PDR": 1470
+    "PDR": 1490
    },
    "RTO-C": {
-    "MXN": 11359
+    "MXN": 11358
    },
    "RH-1": {
-    "RS": 60425
+    "RS": 60464
    },
    "NC-1": {
-    "MXN": 1333
+    "MXN": 1328
    },
    "Oakland S-15W": {
-    "MXC": 767
+    "MXC": 765
    },
    "RH-2": {
-    "R2": 34937
-   },
-   "RM-3": {
-    "RMR": 2584
+    "R2": 34862
    },
    "RH-3": {
-    "RM": 9635
+    "RM": 9660
    },
-   "Oakland RH-1": {
-    "RS": 8215
+   "RM-3": {
+    "RMR": 2559
    },
    "NCD": {
-    "MXN": 7082
+    "MXN": 7127
    },
    "NC-S": {
-    "MXN": 1078
+    "MXN": 1079
    },
    "RM-1": {
-    "RM": 11175
+    "RM": 11274
    },
    "NC-2": {
-    "MXN": 894
+    "MXN": 893
    },
    "RC-4": {
-    "RMR": 2622
+    "RMR": 2624
    },
    "RM-2": {
-    "RM": 3280
+    "RM": 3265
    },
    "RH-1(D)": {
-    "RS": 25445
+    "RS": 25486
    },
    "RM-4": {
-    "RMR": 1734
+    "RMR": 1744
    },
    "Oakland CC-3": {
-    "MXC": 180
+    "MXC": 177
    },
    "Oakland D-LM-3": {
-    "RMR": 62
+    "RMR": 66
    },
    "Oakland D-LM-4": {
-    "MXC": 848
+    "MXC": 844
    },
    "RC-3": {
-    "RMR": 443
+    "RMR": 436
    },
    "Oakland S-16-C": {
-    "PDR": 80
+    "PDR": 77
    },
    "NC-3": {
-    "MXC": 1079
+    "MXC": 1057
    },
    "Oakland S-16-A": {
-    "PDR": 89
+    "PDR": 91
    },
    "Oakland D-LM-5": {
-    "MXC": 453
+    "MXC": 450
    },
    "Oakland D-DT-JLI": {
-    "PDR": 562
+    "PDR": 564
    },
    "Oakland D-LM-2": {
-    "MXD": 410
+    "MXD": 414
    },
    "Oakland CC-1": {
-    "MXC": 199
+    "MXC": 201
    },
    "Oakland D-LM-1": {
-    "MXD": 307
+    "MXD": 309
    },
    "CCB": {
-    "MXC": 186
+    "MXC": 184
    },
    "Oakland D-DT-PM": {
-    "MXD": 123
+    "MXD": 121
    },
    "CRNC": {
-    "MXN": 275
+    "MXN": 271
    },
    "CVR": {
-    "MXC": 93
+    "MXC": 84
    },
    "C-3-O": {
-    "OFC": 1244
+    "OFC": 1250
    },
    "Oakland D-DT-CW": {
-    "MXD": 218
+    "MXD": 209
    },
    "C-3-O(SD)": {
-    "OFC": 1273
+    "OFC": 1218
    },
    "Oakland D-DT-CPW": {
     "MXD": 453
    },
    "C-3-G": {
-    "MXD": 1565
+    "MXD": 1605
    },
    "Oakland CIX-2": {
-    "PDR": 7201
-   },
-   "C-3-R": {
-    "MXD": 857
+    "PDR": 7200
    },
    "C-3-S": {
-    "MXD": 708
+    "MXD": 716
+   },
+   "C-3-R": {
+    "MXD": 853
    },
    "TB DTR": {
-    "RHR": 175
+    "RHR": 163
    },
    "Oakland D-OTN": {
-    "RMR": 483
+    "RMR": 484
    },
    "RH DTR": {
-    "RHR": 457
+    "RHR": 427
    },
    "M-2": {
-    "PORT": 6128
+    "PORT": 6101
    },
    "NCT": {
-    "MXC": 3475
+    "MXC": 3460
    },
    "SB-DTR": {
-    "RHR": 580
+    "RHR": 548
    },
    "MUO": {
-    "MXD": 466
+    "MXD": 460
    },
    "Oakland D-CE-4": {
-    "PORT": 221,
-    "IND": 459
+    "PORT": 222,
+    "IND": 457
    },
    "CMUO": {
-    "MXD": 1263
+    "MXD": 1268
    },
    "MUR": {
-    "RMR": 662
+    "RMR": 690
    },
    "Oakland D-CE-1": {
-    "MXC": 131
+    "MXC": 130
    },
    "RH-1(S)": {
-    "RS": 70
+    "RS": 63
    },
    "SPD": {
-    "MXC": 45
+    "MXC": 46
    },
    "NCT-3": {
-    "MXC": 842
-   },
-   "RTO-1": {
-    "RM": 1681
+    "MXC": 803
    },
    "MUG": {
-    "MXC": 851
+    "MXC": 875
+   },
+   "RTO-1": {
+    "RM": 1673
    },
    "SALI": {
-    "PDR": 562
+    "PDR": 588
    },
    "RED": {
-    "RM": 310
+    "RM": 307
    },
    "Oakland D-CE-5": {
-    "IND": 585,
-    "PORT": 743
+    "IND": 586,
+    "PORT": 737
    },
    "WMUG": {
-    "MXC": 594
+    "MXC": 622
    },
    "MB-RA": {
-    "RMR": 3915
+    "RMR": 3922
    },
    "RED-MX": {
-    "MXN": 223
+    "MXN": 232
    },
    "Oakland D-CE-3": {
-    "PDR": 1401
+    "PDR": 1394
    },
    "MB-O": {
-    "OFC": 169
+    "OFC": 190
    },
    "MR-MU": {
-    "MXD": 368
+    "MXD": 373
    },
    "RCD": {
-    "MXC": 203
+    "MXC": 221
    },
    "Oakland D-CE-6": {
-    "PORT": 1360,
-    "IND": 796
+    "IND": 794,
+    "PORT": 1368
    },
    "UMU": {
-    "MXC": 2814
+    "MXC": 2803
    },
    "WMUO": {
-    "OFC": 121
+    "OFC": 135
    },
    "Oakland D-CE-2": {
-    "PDR": 650
+    "PDR": 645
    },
    "PDR-1-G": {
-    "PDR": 3127
+    "PDR": 3120
    },
    "PDR-1-D": {
-    "PDR": 618
+    "PDR": 633
    },
    "Oakland D-OK-7": {
-    "OS": 68
+    "OS": 64
    },
    "RTO-M": {
-    "RM": 1272
-   },
-   "Oakland D-OK-3": {
-    "RS": 1
+    "RM": 1280
    },
    "Oakland D-CO-6": {
-    "IND": 766,
+    "IND": 765,
     "PORT": 4
    },
    "P70-MU": {
-    "MXC": 550
+    "MXC": 549
    },
    "Oakland OS": {
-    "OS": 4495
+    "OS": 4485
    },
    "NCT-2": {
-    "MXN": 143
+    "MXN": 142
    },
    "PPS-MU": {
-    "MXC": 405
+    "MXC": 402
    },
    "Oakland D-CO-1": {
-    "MXC": 933
+    "MXC": 930
    },
    "Oakland D-CO-2": {
-    "MXC": 2948
+    "MXC": 2942
    },
    "Oakland D-CO-3": {
-    "PDR": 3719
+    "PDR": 3720
    },
    "PDR-2": {
-    "PDR": 9283
+    "PDR": 9282
    },
    "Oakland CR-2": {
-    "MXC": 982
+    "MXC": 978
    },
    "Oakland IO": {
-    "PDR": 116
+    "PDR": 120
    },
    "Oakland D-CO-5": {
-    "PDR": 3173
+    "PDR": 3170
    },
    "PDR-1-B": {
-    "PDR": 357
+    "PDR": 348
    },
    "HP-RA": {
-    "RMR": 7279
+    "RMR": 7273
    },
    "S-MU": {
-    "MXC": 513
+    "MXC": 509
    },
    "BR-MU": {
-    "MXC": 253
+    "MXC": 249
    },
    "NCT-1": {
-    "MXN": 28
+    "MXN": 30
    },
    "PM-R": {
-    "RMR": 1294
+    "RMR": 1302
    },
    "PM-OS": {
-    "OS": 326
+    "OS": 334
    },
    "PM-MU1": {
-    "MXN": 115
+    "MXN": 114
    },
    "PM-MU2": {
     "MXN": 49
    },
    "PM-S": {
-    "INST": 17
+    "INST": 16
    },
    "PM-CF": {
     "INST": 27
    }
   },
   "oakHeightMapTiles": {
-   "corridor": 33514,
+   "corridor": 33452,
    "lakemerritt": 2101,
-   "dtbase": 11895,
-   "dtzip": 5165
+   "dtbase": 11882,
+   "dtzip": 5171
   },
   "nonconforming": {
    "sf": {
-    "buildings": 159501,
-    "overBase": 5694,
-    "overBase10": 928,
-    "overMax": 816,
-    "special": 577,
-    "inOS": 1997,
+    "buildings": 159273,
+    "overBase": 5690,
+    "overBase10": 935,
+    "overMax": 823,
+    "special": 563,
+    "inOS": 2003,
     "byDistrict": {
      "RS": [
-      73380,
-      152
-     ],
-     "INST": [
-      1304,
-      39
+      73381,
+      159
      ],
      "R2": [
-      33355,
-      29
+      33130,
+      28
      ],
      "RM": [
-      20463,
-      179
+      20485,
+      185
      ],
      "MXN": [
-      16080,
-      55
+      16100,
+      54
      ],
      "RMR": [
-      4551,
+      4498,
       162
      ],
      "MXC": [
-      4425,
-      57
+      4448,
+      56
+     ],
+     "INST": [
+      1321,
+      37
      ],
      "MXD": [
-      1015,
-      130
+      1008,
+      127
      ],
      "PDR": [
-      2034,
+      2007,
       11
      ],
      "PORT": [
       272,
-      14
+      12
      ],
      "OFC": [
-      503,
-      83
+      504,
+      87
      ],
      "RHR": [
-      122,
+      116,
       17
      ]
     }
    },
    "oak": {
-    "buildings": 93961,
-    "overBase": 460,
-    "overBase10": 109,
-    "overMax": 108,
+    "buildings": 94218,
+    "overBase": 470,
+    "overBase10": 111,
+    "overMax": 110,
     "special": 0,
-    "inOS": 169,
+    "inOS": 167,
     "byDistrict": {
      "PORT": [
-      249,
+      248,
       0
      ],
      "RS": [
-      43774,
-      74
+      44062,
+      76
      ],
      "MXN": [
-      1659,
+      1623,
       1
      ],
      "RM": [
-      16817,
+      16813,
       12
      ],
      "RMR": [
-      1972,
+      1979,
       16
      ],
      "R2": [
-      24164,
+      24175,
       2
      ],
      "MXC": [
-      2928,
+      2924,
       0
      ],
      "PDR": [
-      929,
+      931,
       1
      ],
      "IND": [
-      379,
+      377,
       0
      ],
      "MXD": [
-      588,
+      587,
       1
      ],
      "INST": [
-      80,
+      79,
       0
      ],
      "RHR": [
@@ -1299,8 +1315,8 @@
    }
   },
   "tileFloorsCheck": {
-   "tiles": 282798,
-   "over": 7476
+   "tiles": 282933,
+   "over": 7405
   },
   "unmapped": {}
  }
