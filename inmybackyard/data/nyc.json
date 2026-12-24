@@ -196,11 +196,11 @@
     "cell": 2,
     "width": 5696,
     "height": 11008,
-    "format": "png"
+    "format": "u8gz"
   },
   "files": {
     "buildings": "nyc-buildings.bin",
-    "ground": "nyc-ground.png",
+    "ground": "nyc-ground.u8z",
     "dem": "nyc-dem.bin",
     "trees": "nyc-trees.bin",
     "owner": "nyc-owner.bin",

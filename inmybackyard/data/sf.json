@@ -107,11 +107,11 @@
     "cell": 2,
     "width": 7392,
     "height": 7248,
-    "format": "png"
+    "format": "u8gz"
   },
   "files": {
     "buildings": "sf-buildings.bin",
-    "ground": "sf-ground.png",
+    "ground": "sf-ground.u8z",
     "dem": "sf-dem.bin",
     "trees": "sf-trees.bin",
     "owner": "sf-owner.bin",

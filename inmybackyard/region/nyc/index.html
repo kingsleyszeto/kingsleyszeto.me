@@ -4,8 +4,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>In My Backyard</title>
-    <script type="module" crossorigin src="/inmybackyard/assets/index-Cgc8Xtyw.js"></script>
-    <link rel="stylesheet" crossorigin href="/inmybackyard/assets/index-BpBkHI7p.css">
+    <script>
+      // The site root is the landing page (src/boot.ts). Decide before first paint.
+      if (['/inmybackyard/', '/inmybackyard/index.html'].includes(location.pathname) && !new URLSearchParams(location.search).get('region'))
+        document.documentElement.classList.add('landing');
+    </script>
+    <script type="module" crossorigin src="/inmybackyard/assets/index-D92azzHN.js"></script>
+    <link rel="stylesheet" crossorigin href="/inmybackyard/assets/index-CvM4tiu-.css">
   </head>
   <body>
     <canvas id="map"></canvas>
@@ -18,12 +23,45 @@
         <span id="loading-msg" role="status">Opening map…</span>
         <span id="loading-percent" aria-hidden="true">0%</span>
       </div>
+      <span id="loading-delay" hidden role="status"></span>
       <button id="loading-retry" hidden>Try again</button>
     </div>
 
+    <!-- Independent of the module bundle so a missing or blocked script
+         cannot leave a permanent 0% loading screen with no recovery. -->
+    <script>
+      (() => {
+        if (document.documentElement.classList.contains('landing')) return;
+        const loading = document.getElementById('loading');
+        const progress = document.getElementById('loading-progress');
+        const delay = document.getElementById('loading-delay');
+        const retry = document.getElementById('loading-retry');
+        retry.onclick = () => location.reload();
+        let last = progress.value;
+        let changed = Date.now();
+        const timer = setInterval(() => {
+          if (!loading.isConnected || loading.classList.contains('done') || progress.hidden) {
+            delay.hidden = true;
+            clearInterval(timer);
+            return;
+          }
+          if (progress.value !== last) {
+            changed = Date.now();
+            last = progress.value;
+            delay.hidden = retry.hidden = true;
+          } else if (Date.now() - changed >= 25000) {
+            delay.textContent = last === 0
+              ? 'The game has not started. Check your connection or reload to try again.'
+              : 'Large maps can take a while. You can keep waiting or reload to try again.';
+            delay.hidden = retry.hidden = false;
+          }
+        }, 1000);
+      })();
+    </script>
+
     <header id="top">
       <div class="brand">
-        <span class="logo">In My Backyard</span>
+        <a class="logo" href="/inmybackyard/" title="All cities">In My Backyard</a>
         <span id="region-name">San Francisco</span>
       </div>
       <div class="clock">
@@ -53,6 +91,7 @@
     <button id="show-ui" hidden title="Show UI (Esc)">Show UI</button>
 
     <aside id="stats">
+      <button id="mobile-stats" aria-expanded="false">Stats</button>
       <div class="stat"><span>Population</span><b id="pop">—</b></div>
       <div class="stat"><span>Jobs</span><b id="jobs">—</b></div>
       <div class="stat"><span>Rent index</span><b id="rent">—</b></div>
