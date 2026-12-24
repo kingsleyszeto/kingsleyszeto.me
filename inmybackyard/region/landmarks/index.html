@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>In My Backyard · Landmark City</title>
+    <link rel="canonical" href="https://kingsleyszeto.me/inmybackyard/region/landmarks/" />
+    <meta name="description" content="Build a fictional city around landmarks from the game’s maps." />
+    <meta property="og:site_name" content="In My Backyard" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://kingsleyszeto.me/inmybackyard/region/landmarks/" />
+    <meta property="og:title" content="In My Backyard · Landmark City" />
+    <meta property="og:description" content="Build a fictional city around landmarks from the game’s maps." />
+    <meta property="og:image" content="https://kingsleyszeto.me/inmybackyard/assets/share-landmarks.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Aerial view of the Landmark City map in In My Backyard" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="In My Backyard · Landmark City" />
+    <meta name="twitter:description" content="Build a fictional city around landmarks from the game’s maps." />
+    <meta name="twitter:image" content="https://kingsleyszeto.me/inmybackyard/assets/share-landmarks.jpg" />
+    <meta name="twitter:image:alt" content="Aerial view of the Landmark City map in In My Backyard" />
+    <script>
+      // The site root is the landing page (src/boot.ts). Decide before first paint.
+      if (['/inmybackyard/', '/inmybackyard/index.html'].includes(location.pathname) && !new URLSearchParams(location.search).get('region'))
+        document.documentElement.classList.add('landing');
+    </script>
+    <script type="module" crossorigin src="/inmybackyard/assets/index-BORmfe7u.js"></script>
+    <link rel="stylesheet" crossorigin href="/inmybackyard/assets/index-a43JAKqj.css">
+  </head>
+  <body>
+    <canvas id="map"></canvas>
+
+    <div id="loading">
+      <div class="logo">In My Backyard</div>
+      <div id="loading-city"></div>
+      <progress id="loading-progress" aria-label="Map loading progress" max="100" value="0"></progress>
+      <div class="loading-stage">
+        <span id="loading-msg" role="status">Opening map…</span>
+        <span id="loading-percent" aria-hidden="true">0%</span>
+      </div>
+      <span id="loading-delay" hidden role="status"></span>
+      <button id="loading-retry" hidden>Try again</button>
+    </div>
+
+    <!-- Independent of the module bundle so a missing or blocked script
+         cannot leave a permanent 0% loading screen with no recovery. -->
+    <script>
+      (() => {
+        if (document.documentElement.classList.contains('landing')) return;
+        const loading = document.getElementById('loading');
+        const progress = document.getElementById('loading-progress');
+        const delay = document.getElementById('loading-delay');
+        const retry = document.getElementById('loading-retry');
+        retry.onclick = () => location.reload();
+        const message = document.getElementById('loading-msg');
+        let last = progress.value + message.textContent;
+        let changed = Date.now();
+        const timer = setInterval(() => {
+          if (!loading.isConnected || loading.classList.contains('done') || progress.hidden) {
+            delay.hidden = true;
+            clearInterval(timer);
+            return;
+          }
+          const activity = progress.value + message.textContent;
+          if (activity !== last) {
+            changed = Date.now();
+            last = activity;
+            delay.hidden = retry.hidden = true;
+          } else if (Date.now() - changed >= 25000) {
+            delay.textContent = last === 0
+              ? 'The game has not started. Check your connection or reload to try again.'
+              : 'Large maps can take a while. You can keep waiting or reload to try again.';
+            delay.hidden = retry.hidden = false;
+          }
+        }, 1000);
+      })();
+    </script>
+
+    <header id="top">
+      <div class="brand">
+        <a class="logo" href="/inmybackyard/" title="All cities">In My Backyard</a>
+        <span id="region-name">San Francisco</span>
+      </div>
+      <div class="clock">
+        <span id="date">Jan 1, 2026</span>
+        <div class="speeds" role="group" aria-label="Game speed">
+          <button data-speed="0" title="Pause (Space)">❚❚</button>
+          <button data-speed="1" title="Turtle">▶</button>
+          <button data-speed="2" title="Llama">▶▶</button>
+          <button data-speed="3" title="Cheetah">▶▶▶</button>
+        </div>
+      </div>
+      <div class="rotate" role="group" aria-label="Rotate view">
+        <button id="rot-l" title="Rotate left ( [ )" aria-label="Rotate left">↺</button>
+        <button id="facing" title="Right-drag to rotate and tilt. Page Up / Down adjusts tilt. Click or press Home to reset tilt.">NE 30°</button>
+        <button id="rot-r" title="Rotate right ( ] )" aria-label="Rotate right">↻</button>
+      </div>
+      <label class="jump">
+        <select id="jump" aria-label="Jump to neighborhood"></select>
+      </label>
+      <button id="hide-ui" title="Hide UI" aria-label="Hide UI">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true">
+          <path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/>
+        </svg>
+        <span>Hide UI</span>
+      </button>
+    </header>
+    <button id="show-ui" hidden title="Show UI (Esc)">Show UI</button>
+
+    <aside id="stats">
+      <button id="mobile-stats" aria-expanded="false">Stats</button>
+      <div class="stat"><span>Population</span><b id="pop">—</b></div>
+      <div class="stat"><span>Jobs</span><b id="jobs">—</b></div>
+      <div class="stat"><span>Rent index</span><b id="rent">—</b></div>
+      <div class="stat"><span>Building</span><b id="building">—</b></div>
+      <div class="stat"><span>City funds</span><b id="funds">—</b></div>
+      <div class="rci" title="Demand by use: housing / retail / office / industry">
+        <div class="bar r" title="Housing"><i id="d-res"></i><label>H</label></div>
+        <div class="bar c" title="Retail"><i id="d-retail"></i><label>R</label></div>
+        <div class="bar o" title="Office"><i id="d-office"></i><label>O</label></div>
+        <div class="bar i" title="Production, distribution and repair demand (workshops, warehouses and light industry)"><i id="d-pdr"></i><label>I</label></div>
+      </div>
+      <div class="views" role="group" aria-label="View">
+        <button data-view="city" class="on">City</button>
+        <button data-view="zones">Zones</button>
+        <button data-view="height" title="Height limits">Height</button>
+      </div>
+      <div id="legend"></div>
+      <button id="reset-map" class="debug" title="Start a new city, in Hard or Sandbox mode">↺ New city</button>
+    </aside>
+
+    <div id="info" hidden></div>
+    <div id="toast" hidden></div>
+    <div id="cost" hidden></div>
+
+    <nav id="tools" aria-label="Tools"></nav>
+
+    <footer id="credits">
+      <button class="ci" type="button" aria-label="Map data credits" aria-expanded="false">© Credits</button>
+      <span class="ct">Map data © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">OpenStreetMap</a>
+      contributors · Zoning: <a href="https://data.sfgov.org/d/3i4a-hu95" target="_blank" rel="noreferrer">SF Planning / DataSF</a>,
+      <a href="https://services.arcgis.com/9tC74aDHuml0x5Yz/ArcGIS/rest/services/Zoning_Group_Layers_Eff20261020_Ord13901/FeatureServer/0" target="_blank" rel="noreferrer">Oakland</a>
+      · <a href="https://github.com/microsoft/GlobalMLBuildingFootprints" target="_blank" rel="noreferrer">Microsoft footprints</a>
+      · Art direction after <a href="https://isometricsf.com" target="_blank" rel="noreferrer">isometric sf</a></span>
+    </footer>
+
+  </body>
+</html>
