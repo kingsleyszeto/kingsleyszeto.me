@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="referrer" content="no-referrer">
+  <title>Traffic · kingsleyszeto.me</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="bar">
+      <strong><span class="round">K</span> kingsleyszeto.me</strong>
+      <span class="private">Private</span>
+    </div>
+  </header>
+  <main>
+    <div class="heading">
+      <h1>Site traffic</h1>
+      <div id="period" role="group" aria-label="Date range">
+        <button data-days="1" aria-pressed="false">Today</button>
+        <button data-days="7" aria-pressed="true">7 days</button>
+        <button data-days="30" aria-pressed="false">30 days</button>
+      </div>
+    </div>
+    <div class="status"><span id="message" role="status">Loading…</span><button id="refresh">Refresh ↻</button></div>
+    <div id="board" hidden>
+      <dl class="metrics">
+        <div><dt>Est. visitors</dt><dd id="visitors"></dd></div>
+        <div><dt>Page views</dt><dd id="views"></dd></div>
+        <div><dt>AI referrals</dt><dd id="aiReferrals"></dd></div>
+        <div><dt>AI bot hits</dt><dd id="aiBots"></dd></div>
+      </dl>
+      <p id="empty" hidden>No traffic recorded for this period yet.</p>
+      <section id="history">
+        <div class="chart-heading">
+          <h2>Daily traffic</h2>
+          <div class="key"><span>Visitors</span><span>Views</span></div>
+        </div>
+        <div id="chart"></div>
+        <div class="axis"><span id="start"></span><span id="end"></span></div>
+        <output id="detail"></output>
+      </section>
+      <div class="columns">
+        <section><h2>Countries <small>Views</small></h2><div id="country"></div></section>
+        <section><h2>Referrers <small>Views</small></h2><div id="source"></div></section>
+      </div>
+      <section>
+        <h2>Automated traffic <small>Hits</small></h2>
+        <div id="aiBot"></div>
+        <p>AI referrals are visits from links on AI sites. AI bot hits are separate requests from software that identifies itself as an AI agent or crawler. These labels can be spoofed.</p>
+      </section>
+      <footer>
+        <p>Portfolio only · UTC days · Approximate countries</p>
+        <p>Visitor estimates count browsers with storage enabled. Different devices and cleared storage can inflate counts. <span id="unknown"></span></p>
+        <p>Views exclude detected bots. Requests that skip or block JavaScript are invisible here, including many AI crawlers.</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

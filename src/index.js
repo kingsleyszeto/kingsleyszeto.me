@@ -5,6 +5,7 @@ import './index.css';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import { recordView } from './traffic';
 
 ReactDOM.render(
   <React.StrictMode>
@@ -30,3 +31,7 @@ ReactDOM.render(
 // to log results (for example: reportWebVitals(console.log))
 // or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
 reportWebVitals();
+
+recordView(process.env.REACT_APP_TRAFFIC_ORIGIN).catch(() => {
+  // Analytics is optional. A blocked request must never affect the portfolio.
+});

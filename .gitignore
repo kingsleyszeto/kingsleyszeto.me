@@ -21,3 +21,10 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+# Private analytics credentials and local Worker state
+/analytics/node_modules/
+/analytics/.wrangler/
+/analytics/.dev.vars*
+/analytics/.env*
+/analytics/*.webloc
