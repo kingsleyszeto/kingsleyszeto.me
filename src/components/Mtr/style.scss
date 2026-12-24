@@ -26,6 +26,14 @@
   fill: #1b405d;
 }
 
+.mtr-overpass {
+  stroke: #fff;
+}
+
+.theme-dark .mtr-overpass {
+  stroke: #0f1115;
+}
+
 .city-hk {
   [data-mtr="TST"] {
     margin-top: 92px;

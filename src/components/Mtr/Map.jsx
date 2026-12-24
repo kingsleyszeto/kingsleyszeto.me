@@ -1,6 +1,30 @@
 /* eslint-disable react/prop-types */
 import React, { useLayoutEffect, useRef, useState } from 'react';
 
+const tsuenWanX = 156;
+const eastRailColor = '#53b7e8';
+
+function Marker({ code, y, index }) {
+  // Parallel lines share a horizontal pill. Perpendicular transfers stay on one axis.
+  const left = { WTS: 150, TST: tsuenWanX, MEF: tsuenWanX }[code] || 134;
+  const right = { ADM: 166, CEN: tsuenWanX, MOK: tsuenWanX }[code] || left;
+  const height = code === 'KOT' || code === 'MEF' ? 36 : 20;
+  return (
+    <rect
+      data-stop={code}
+      style={{ '--stop-index': index }}
+      x={left - 10}
+      y={y - height / 2}
+      width={right - left + 20}
+      height={height}
+      rx="10"
+      fill="white"
+      stroke="#101820"
+      strokeWidth="4"
+    />
+  );
+}
+
 // Each train follows the same path as its line, in both directions.
 function Line({
   id, color, path, seconds,
@@ -85,7 +109,7 @@ function MtrMap() {
           />
           <Line
             id="east-rail"
-            color="#53b7e8"
+            color={eastRailColor}
             path={`M 845 -200 V ${centers.ADM - 54} q 0 54 -54 54 H 166`}
             seconds={6}
           />
@@ -110,27 +134,24 @@ function MtrMap() {
           <Line
             id="tsuen-wan"
             color="#ed1c24"
-            path={`M 150 ${centers.ADM} V ${centers.MEF + 600}`}
+            path={`M ${tsuenWanX} ${centers.ADM} V ${centers.MEF + 600}`}
             seconds={11}
           />
-          {Object.entries(centers).map(([code, y], index) => {
-            const left = ['WTS', 'TST', 'MEF'].includes(code) ? 150 : 134;
-            const right = { ADM: 166, CEN: 150, MOK: 150 }[code] || left;
-            return (
-              <rect
-                key={code}
-                style={{ '--stop-index': index }}
-                x={left - 10}
-                y={y - 10}
-                width={right - left + 20}
-                height="20"
-                rx="10"
-                fill="white"
-                stroke="#101820"
-                strokeWidth="4"
-              />
-            );
-          })}
+          {/* East Rail crosses the red and brown tracks without changing lines there. */}
+          <path
+            className="mtr-overpass"
+            d={`M ${tsuenWanX - 9} ${centers.KOT} h 18 M 856 ${centers.KOT} h 18`}
+            strokeWidth="15"
+          />
+          <Line
+            id="east-rail-kot"
+            color={eastRailColor}
+            path={`M -1000 ${centers.KOT} H 2000`}
+            seconds={10}
+          />
+          {Object.entries(centers).map(([code, y], index) => (
+            <Marker key={code} code={code} y={y} index={index} />
+          ))}
         </svg>
       )}
     </div>

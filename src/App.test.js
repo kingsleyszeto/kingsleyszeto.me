@@ -30,6 +30,14 @@ test('switches to bilingual HK signs and preserves portfolio links in every city
     expect(screen.getByRole('link', { name: /Po Lam.*Policygenius/ })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Mong Kok.*HackNY/ })).toBeInTheDocument();
     expect(screen.getByText('Mei Foo')).toBeInTheDocument();
+    const markers = [...document.querySelectorAll('.mtr-map [data-stop]')];
+    const transfers = (dimension) => markers
+      .filter((marker) => Number(marker.getAttribute(dimension)) > 20)
+      .map((marker) => marker.dataset.stop);
+    expect(markers).toHaveLength(12);
+    expect(transfers('width')).toEqual(['ADM', 'CEN', 'MOK']);
+    expect(transfers('height')).toEqual(['KOT', 'MEF']);
+    expect(document.querySelector('#east-rail-kot')).toHaveAttribute('stroke', '#53b7e8');
     expect(links()).toEqual(originalLinks);
 
     fireEvent.click(city('NY'));
