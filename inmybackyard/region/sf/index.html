@@ -9,7 +9,7 @@
       if (['/inmybackyard/', '/inmybackyard/index.html'].includes(location.pathname) && !new URLSearchParams(location.search).get('region'))
         document.documentElement.classList.add('landing');
     </script>
-    <script type="module" crossorigin src="/inmybackyard/assets/index-dIw2LPCn.js"></script>
+    <script type="module" crossorigin src="/inmybackyard/assets/index-DAC5yP3T.js"></script>
     <link rel="stylesheet" crossorigin href="/inmybackyard/assets/index-a43JAKqj.css">
   </head>
   <body>
@@ -37,7 +37,8 @@
         const delay = document.getElementById('loading-delay');
         const retry = document.getElementById('loading-retry');
         retry.onclick = () => location.reload();
-        let last = progress.value;
+        const message = document.getElementById('loading-msg');
+        let last = progress.value + message.textContent;
         let changed = Date.now();
         const timer = setInterval(() => {
           if (!loading.isConnected || loading.classList.contains('done') || progress.hidden) {
@@ -45,9 +46,10 @@
             clearInterval(timer);
             return;
           }
-          if (progress.value !== last) {
+          const activity = progress.value + message.textContent;
+          if (activity !== last) {
             changed = Date.now();
-            last = progress.value;
+            last = activity;
             delay.hidden = retry.hidden = true;
           } else if (Date.now() - changed >= 25000) {
             delay.textContent = last === 0
